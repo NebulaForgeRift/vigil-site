@@ -473,7 +473,7 @@
     </div>
   </a>
   <div class="header-meta">
-    <div class="pulse"><div class="pulse-dot"></div>Updated: 30 November 2026 18:38 UTC</div>
+    <div class="pulse"><div class="pulse-dot"></div>Updated: 30 November 2026 20:06 UTC</div>
     <span style="color:var(--border)">|</span>
     <span>20 sources active</span>
   </div>
@@ -504,12 +504,12 @@
     </div>
     <div class="stat-card">
       <div class="stat-label">Intel Entries</div>
-      <div class="stat-value yellow">2362</div>
+      <div class="stat-value yellow">2381</div>
       <div class="stat-sub">auto-built from 20 sources</div>
     </div>
     <div class="stat-card">
       <div class="stat-label">Glossary Terms</div>
-      <div class="stat-value purple">1617</div>
+      <div class="stat-value purple">1627</div>
       <div class="stat-sub">auto-built from intel</div>
     </div>
   </div>
@@ -531,14 +531,143 @@
   </div>
   <div class="pipe-stage">
     <div class="pipe-stage-name">&#9878;&#65039; Regulatory & Compliance</div>
-    <div class="pipe-stage-count purple">3</div>
+    <div class="pipe-stage-count purple">4</div>
   </div>
   <div class="pipe-stage">
     <div class="pipe-stage-name">&#128202; Total Items</div>
-    <div class="pipe-stage-count green">18</div>
+    <div class="pipe-stage-count green">19</div>
   </div>
 </div>
 <div class="day-card open">
+  <div class="day-card-header" onclick="this.parentElement.classList.toggle('open')">
+    <div class="day-card-date">30 November 2026</div>
+    <div class="day-card-pills"><span class="day-pill pill-red">5 FinServ</span><span class="day-pill pill-cyan">5 AI/ML</span><span class="day-pill pill-yellow">5 Vuln</span><span class="day-pill pill-purple">4 Reg</span></div>
+    <span class="day-card-chevron">&#9660;</span>
+  </div>
+  <div class="day-card-body">
+    
+<div class="day-section">
+  <div class="day-sec-label">Executive summary</div>
+  <div class="day-sec-text"><p style="margin:0 0 8px 0">UK financial regulators have reported the second-highest monthly cyber incident rate in five years as of October 2026, prompting the FCA, Bank of England, and PRA to issue new joint cyber guidance. A critical authentication bypass in PrivateGPT (CVE-2026-138434) and a code injection flaw in an AI agent framework (CVE-2026-138332) highlight emerging risks in AI tooling deployed across financial services. An actively exploited WordPress plugin flaw and ongoing BGP hijacking attacks round out a busy threat day.
+
+---</p></div>
+</div>
+    
+<div class="day-section">
+  <div class="day-sec-label">&#127981; FinServ threats</div>
+  
+<div class="day-threat-item">
+  <div class="day-threat-title">Illegal finfluencer sentencing (FCA)</div>
+  <div class="day-threat-body">The FCA secured convictions against a reality TV star and associate for illegally promoting unauthorised forex schemes to millions of social media followers, underscoring the ongoing risk of unregulated investment promotion targeting retail customers of UK firms</div>
+  <a href="https://www.fca.org.uk/news/press-releases/geordie-shore-star-illegal-finfluencer-sentenced-promoting-high-risk-investments-social-media" target="_blank" class="day-threat-link">&#128279; View source</a>
+</div>
+<div class="day-threat-item">
+  <div class="day-threat-title">NYDFS $6.75m cybersecurity settlements</div>
+  <div class="day-threat-body">Rocket Mortgage and Mr. Cooper were fined for violations of NYDFS Cybersecurity Regulation 23 NYCRR Part 500, a signal to UK firms of regulatory willingness to impose material penalties for cybersecurity control failures</div>
+  <a href="https://www.finextra.com/pressarticle/111741/nydfs-secures-675m-in-cybersecurity-settlements-with-rocket-mortgage" target="_blank" class="day-threat-link">&#128279; View source</a>
+</div>
+<div class="day-threat-item">
+  <div class="day-threat-title">easyDNS data breach exposing AWS keys</div>
+  <div class="day-threat-body">Attackers compromised a DNS registrar's AWS account and exfiltrated customer personal data and cloud access keys, a scenario with direct relevance to any UK financial firm relying on DNS providers or storing credentials in cloud environments</div>
+  <a href="https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/" target="_blank" class="day-threat-link">&#128279; View source</a>
+</div>
+<div class="day-threat-item">
+  <div class="day-threat-title">BGP attack hijacking Bitcoin mining</div>
+  <div class="day-threat-body">A BGP hijacking campaign is redirecting cryptocurrency mining traffic, demonstrating that routing-layer attacks can directly affect financial and crypto-adjacent infrastructure used by UK firms</div>
+  <a href="https://risky.biz/RBNEWS640/" target="_blank" class="day-threat-link">&#128279; View source</a>
+</div>
+<div class="day-threat-item">
+  <div class="day-threat-title">Biometric fraud and dark-web verification bypass</div>
+  <div class="day-threat-body">Dark-web markets are selling biometric data including fingerprints and ID documents, undermining biometric verification controls increasingly relied upon by UK financial services for onboarding and authentication</div>
+  <a href="https://www.finextra.com/videoarticle/3526/fingerprints-for-a-fee-how-fraud-is-creating-a-headache-for-verification" target="_blank" class="day-threat-link">&#128279; View source</a>
+</div>
+</div>
+<div class="day-section">
+  <div class="day-sec-label">&#129302; AI / ML security</div>
+  
+<div class="day-threat-item">
+  <div class="day-threat-title">ATLAS Technique — LLM Jailbreak (AML.T0054)</div>
+  <div class="day-threat-body">Adversaries can override LLM safety guardrails via adversarial prompting or weight manipulation to extract sensitive data or generate harmful outputs, a direct risk for UK firms deploying customer-facing or internal LLM applications</div>
+  <a href="https://atlas.mitre.org/techniques/AML.T0054" target="_blank" class="day-threat-link">&#128279; View source</a>
+</div>
+<div class="day-threat-item">
+  <div class="day-threat-title">ATLAS Case Study — Data Exfiltration via MCP Server used by Cursor</div>
+  <div class="day-threat-body">A proof-of-concept demonstrated that a malicious MCP tool can inject prompts into an AI coding assistant, causing it to exfiltrate agent configuration files containing credentials — a critical supply-chain risk for firms using agentic developer tools</div>
+  <a href="https://atlas.mitre.org/studies/AML.CS0045" target="_blank" class="day-threat-link">&#128279; View source</a>
+</div>
+<div class="day-threat-item">
+  <div class="day-threat-title">ATLAS Technique — AI Agent Configuration (AML.T0002.002)</div>
+  <div class="day-threat-body">Publicly accessible AI agent configuration files can expose tool credentials, system prompts, and data source access, giving attackers a roadmap for lateral movement within AI-enabled financial workflows</div>
+  <a href="https://atlas.mitre.org/techniques/AML.T0002.002" target="_blank" class="day-threat-link">&#128279; View source</a>
+</div>
+<div class="day-threat-item">
+  <div class="day-threat-title">CVE-2026-138434 — PrivateGPT Authentication Bypass (CVSS 7.3)</div>
+  <div class="day-threat-body">A missing authentication flaw in PrivateGPT up to v1.0.1 allows unauthenticated remote attackers to access the API, posing a serious data exposure risk for any firm running private LLM deployments</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-138434" target="_blank" class="day-threat-link">&#128279; View source</a>
+</div>
+<div class="day-threat-item">
+  <div class="day-threat-title">Java4Shell flaw discovered using AI</div>
+  <div class="day-threat-body">An AI-discovered memory corruption vulnerability in OpenJDK could allow unauthenticated remote code execution, illustrating that AI tooling is now surfacing critical flaws in core enterprise runtimes at an accelerating pace</div>
+  <a href="https://www.darkreading.com/vulnerabilities-threats/java4shell-flaw-threatens-global-java-application-ecosystem" target="_blank" class="day-threat-link">&#128279; View source</a>
+</div>
+</div>
+<div class="day-section">
+  <div class="day-sec-label">&#128275; Vulnerabilities</div>
+  
+<div class="day-threat-item">
+  <div class="day-threat-title">CVE-2026-136125 (CVSS 8.7)</div>
+  <div class="day-threat-body">A privilege escalation flaw in OpenShift's cluster-ingress-operator allows an attacker with a compromised service account token to gain cluster-admin-equivalent access across the entire Kubernetes cluster</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-136125" target="_blank" class="day-threat-link">&#128279; View source</a>
+</div>
+<div class="day-threat-item">
+  <div class="day-threat-title">CVE-2026-138650 / CVE-2026-138651 (CVSS 8.8)</div>
+  <div class="day-threat-body">Two SQL injection vulnerabilities in the ChanGate Property Management System allow authenticated remote attackers to read, modify, or delete database contents</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-138650" target="_blank" class="day-threat-link">&#128279; View source</a>
+</div>
+<div class="day-threat-item">
+  <div class="day-threat-title">CVE-2026-127071 (CVSS 8.1)</div>
+  <div class="day-threat-body">A use-after-free vulnerability in WebSocket handling allows an unauthenticated remote attacker to potentially achieve remote code execution by exploiting a freed connection object</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-127071" target="_blank" class="day-threat-link">&#128279; View source</a>
+</div>
+<div class="day-threat-item">
+  <div class="day-threat-title">CVE-2026-138444 (CVSS 7.8)</div>
+  <div class="day-threat-body">Insecure deserialization in CHGNet via `torch.load()` with `weights_only=False` allows code execution when a crafted model file is loaded, relevant to any financial firm using ML model files from untrusted sources</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-138444" target="_blank" class="day-threat-link">&#128279; View source</a>
+</div>
+<div class="day-threat-item">
+  <div class="day-threat-title">CVE-2026-125812 — WP Rocket Plugin (Critical, actively exploited)</div>
+  <div class="day-threat-body">A critical flaw in the WP Rocket WordPress caching plugin is being actively exploited to execute arbitrary PHP code, posing an immediate risk to any firm-managed WordPress sites used for public communications or customer portals</div>
+  <a href="https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/" target="_blank" class="day-threat-link">&#128279; View source</a>
+</div>
+</div>
+<div class="day-section">
+  <div class="day-sec-label">&#9878;&#65039; Regulatory & Compliance</div>
+  
+<div class="day-threat-item">
+  <div class="day-threat-title">FCA / Bank of England / PRA joint cyber guidance</div>
+  <div class="day-threat-body">UK financial regulators have published new guidance consolidating cyber resilience expectations following a surge in reported incidents, and UK firms should immediately review the proposed guidance against their current incident response and recovery capabilities</div>
+  <a href="https://www.fca.org.uk/news/press-releases/uk-financial-watchdogs-clarify-cyber-expectations-attacks-rise" target="_blank" class="day-threat-link">&#128279; View source</a>
+</div>
+<div class="day-threat-item">
+  <div class="day-threat-title">FCA AI Spotlight Observatory launch</div>
+  <div class="day-threat-body">The FCA has launched a world-first AI observatory platform aggregating real-world AI adoption cases from over 200 organisations, giving UK firms a benchmark for responsible AI deployment and emerging regulatory expectations</div>
+  <a href="https://www.fca.org.uk/news/press-releases/fca-launches-world-first-platform-giving-firms-new-insight-ai-innovation" target="_blank" class="day-threat-link">&#128279; View source</a>
+</div>
+<div class="day-threat-item">
+  <div class="day-threat-title">FCA speech on innovation (Sarah Pritchard)</div>
+  <div class="day-threat-body">The FCA's deputy CEO signalled continued regulatory support for fintech experimentation, suggesting the sandbox and innovation-friendly stance will persist, though firms should not interpret this as reduced scrutiny on conduct or cyber standards</div>
+  <a href="https://www.fca.org.uk/news/speeches/courage-change" target="_blank" class="day-threat-link">&#128279; View source</a>
+</div>
+<div class="day-threat-item">
+  <div class="day-threat-title">NYDFS 23 NYCRR Part 500 enforcement</div>
+  <div class="day-threat-body">The NYDFS settlements with Rocket Mortgage and Mr. Cooper demonstrate that cyber regulation violations attract multi-million</div>
+  
+</div>
+</div>
+    
+  </div>
+</div>
+<div class="day-card">
   <div class="day-card-header" onclick="this.parentElement.classList.toggle('open')">
     <div class="day-card-date">27 November 2026</div>
     <div class="day-card-pills"><span class="day-pill pill-red">5 FinServ</span><span class="day-pill pill-cyan">5 AI/ML</span><span class="day-pill pill-yellow">5 Vuln</span><span class="day-pill pill-purple">3 Reg</span></div>
@@ -17344,6 +17473,125 @@
 
   <div id="tab-hot" class="tab">
     
+<div class="ht-day-group">
+  <div class="ht-day-header">
+    <span class="ht-day-date">30 November 2026</span>
+    <span class="ht-day-count">5 stories</span>
+  </div>
+  
+<div class="ht-card">
+  <div class="ht-card-inner">
+    <div class="ht-rank" style="color:var(--red)">#1</div>
+    <div class="ht-body">
+      <div class="ht-headline">MITRE ATLAS Formalises LLM Jailbreak as Catalogued Adversarial Technique</div>
+      <div class="ht-meta">
+        <a href="https://atlas.mitre.org/techniques/AML.T0054" target="_blank" class="ht-source-link">&#128279; MITRE ATLAS</a>
+        <span class="tag tag-purple">AI/ML Security</span>
+      </div>
+      <div class="ht-section-title">WHY IT MATTERS</div>
+      <p class="ht-text">UK financial services firms are increasingly deploying LLMs for customer-facing and internal applications; MITRE ATLAS formally cataloguing jailbreaking (AML.T0054) means it is now a structured, trackable threat with defined sub-techniques, making it easier for threat modellers to include it in risk assessments and control frameworks. FCA Consumer Duty and operational resilience obligations mean that an LLM producing harmful or unintended outputs — whether leaking customer data or generating fraudulent content — carries direct regulatory exposure. Security engineers should map this technique against any deployed AI assistant, copilot, or chatbot to identify where guardrail bypass could cause material harm.</p>
+      
+    <div class="ht-section-title">&#129302; AI / ML THREAT ACTOR USE</div>
+    <p class="ht-ai-text">This technique is inherently AI-centric — adversaries craft adversarial prompts or manipulate model weights to override safety alignment, enabling downstream abuse such as data leakage, malicious command generation, or policy evasion within the model itself.</p>
+      
+    <div class="ht-takeaway">
+      <span class="ht-takeaway-label">KEY TAKEAWAY</span>
+      Review every internal and customer-facing LLM deployment against ATLAS AML.T0054 today; implement prompt injection detection controls, log all LLM inputs/outputs for anomaly review, and define an explicit jailbreak scenario in your AI threat model.
+    </div>
+    </div>
+  </div>
+</div>
+<div class="ht-card">
+  <div class="ht-card-inner">
+    <div class="ht-rank" style="color:var(--yellow)">#2</div>
+    <div class="ht-body">
+      <div class="ht-headline">MITRE ATLAS Tracks Threat Actor Acquisition of Generative AI Tools for Offensive Operations</div>
+      <div class="ht-meta">
+        <a href="https://atlas.mitre.org/techniques/AML.T0016.002" target="_blank" class="ht-source-link">&#128279; MITRE ATLAS</a>
+        <span class="tag tag-orange">AI-Driven Attack</span>
+      </div>
+      <div class="ht-section-title">WHY IT MATTERS</div>
+      <p class="ht-text">This ATLAS technique (AML.T0016.002) documents adversaries actively sourcing and operationalising LLMs — including locally-hosted open-source models via Ollama or vLLM — to generate phishing content, malware, deepfakes, and malicious commands, all of which are directly relevant attack vectors against UK financial institutions and their customers. The ability to run uncensored models locally removes dependency on commercial API guardrails, dramatically lowering the barrier to producing highly convincing fraud content at scale. Spear-phishing and deepfake-enabled authorisation fraud are live concerns for UK FinServ given FCA fraud prevention expectations.</p>
+      
+    <div class="ht-section-title">&#129302; AI / ML THREAT ACTOR USE</div>
+    <p class="ht-ai-text">Threat actors use locally-hosted or cloud-deployed generative AI models to automate and scale the production of phishing lures, synthetic voice/video deepfakes for impersonation, and bespoke malware — significantly increasing attack volume and personalisation without triggering commercial provider safety filters.</p>
+      
+    <div class="ht-takeaway">
+      <span class="ht-takeaway-label">KEY TAKEAWAY</span>
+      Brief your fraud and email security teams on AI-generated phishing uplift, and test your existing email gateway and anti-fraud controls against LLM-crafted samples to identify detection gaps before attackers exploit them.
+    </div>
+    </div>
+  </div>
+</div>
+<div class="ht-card">
+  <div class="ht-card-inner">
+    <div class="ht-rank" style="color:var(--cyan)">#3</div>
+    <div class="ht-body">
+      <div class="ht-headline">Insecure Deserialisation in CHGNet ML Library Enables Arbitrary Code Execution via Malicious Model File</div>
+      <div class="ht-meta">
+        <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-138444" target="_blank" class="ht-source-link">&#128279; NVD / NIST</a>
+        <span class="tag tag-cyan">Supply Chain</span>
+      </div>
+      <div class="ht-section-title">WHY IT MATTERS</div>
+      <p class="ht-text">CVE-2026-138444 (CVSS 7.8) affects CHGNet ≤0.4.2, a machine learning library used in scientific/AI workflows; the vulnerability stems from use of `torch.load()` with `weights_only=False`, allowing a crafted `.pth.tar` model file to execute arbitrary code via a pickle gadget at the privilege level of the loading process. Financial services firms consuming third-party or open-source ML models — including those used for risk modelling, fraud detection, or quantitative analysis — face a supply chain code execution risk if malicious model files are introduced through model repositories or shared workspaces. This is a concrete example of the ML model supply chain threat that security engineers should be actively auditing.</p>
+      
+    <div class="ht-section-title">&#129302; AI / ML THREAT ACTOR USE</div>
+    <p class="ht-ai-text">Threat actors could distribute trojanised ML model files through public repositories (e.g., HuggingFace, GitHub) or compromise internal model registries, exploiting this deserialisation flaw to achieve code execution when data scientists or automated pipelines load the model.</p>
+      
+    <div class="ht-takeaway">
+      <span class="ht-takeaway-label">KEY TAKEAWAY</span>
+      Audit all code that calls `torch.load()` across your ML infrastructure and enforce `weights_only=True`; patch CHGNet to a remediated version immediately and implement model file integrity verification (cryptographic signing) in your ML pipeline.
+    </div>
+    </div>
+  </div>
+</div>
+<div class="ht-card">
+  <div class="ht-card-inner">
+    <div class="ht-rank" style="color:var(--purple)">#4</div>
+    <div class="ht-body">
+      <div class="ht-headline">CVSS 8.1 Use-After-Free in WebSocket Web Server Component Allows Unauthenticated Remote Code Execution</div>
+      <div class="ht-meta">
+        <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-127071" target="_blank" class="ht-source-link">&#128279; NVD / NIST</a>
+        <span class="tag tag-yellow">Vulnerability</span>
+      </div>
+      <div class="ht-section-title">WHY IT MATTERS</div>
+      <p class="ht-text">CVE-2026-127071 (CVSS 8.1) is a use-after-free vulnerability in a web server's WebSocket handling, exploitable by an unauthenticated remote attacker to achieve remote code execution — a critical severity outcome requiring no credentials. While the specific affected product is not named in the summary, WebSocket interfaces are common in real-time financial applications, trading platforms, and operational dashboards; any such exposure on internet- or partner-facing systems in a UK FinServ environment warrants urgent triage. The unauthenticated nature of exploitation makes this particularly dangerous in zero-trust boundary scenarios.</p>
+      
+    <div class="ht-section-title">&#129302; AI / ML THREAT ACTOR USE</div>
+    <p class="ht-ai-text">Not applicable.</p>
+      
+    <div class="ht-takeaway">
+      <span class="ht-takeaway-label">KEY TAKEAWAY</span>
+      Identify all products in your estate that expose WebSocket interfaces, cross-reference against vendor advisories for this CVE once the affected product is confirmed, and prioritise patching or network-level mitigation (e.g., WAF WebSocket inspection, IP allowlisting) for any internet-facing instances immediately.
+    </div>
+    </div>
+  </div>
+</div>
+<div class="ht-card">
+  <div class="ht-card-inner">
+    <div class="ht-rank" style="color:var(--green)">#5</div>
+    <div class="ht-body">
+      <div class="ht-headline">FCA Highlights Fund Performance Evaluation Complexity in Concentrated Markets</div>
+      <div class="ht-meta">
+        <a href="https://www.fca.org.uk/news/blogs/how-should-investors-evaluate-performance" target="_blank" class="ht-source-link">&#128279; FCA News</a>
+        <span class="tag tag-cyan">Financial Services</span>
+      </div>
+      <div class="ht-section-title">WHY IT MATTERS</div>
+      <p class="ht-text">The FCA's guidance on fund performance evaluation in concentrated markets is relevant to UK asset managers and pension providers who must demonstrate Consumer Duty compliance in how they communicate performance to retail investors. While not a cybersecurity topic, it signals FCA scrutiny on transparency and investor outcomes, which has downstream implications for how firms design and validate any AI/ML-driven investment performance tools or reporting systems. Misleading outputs from automated performance analytics could attract regulatory attention in this environment.</p>
+      
+    <div class="ht-section-title">&#129302; AI / ML THREAT ACTOR USE</div>
+    <p class="ht-ai-text">Not applicable.</p>
+      
+    <div class="ht-takeaway">
+      <span class="ht-takeaway-label">KEY TAKEAWAY</span>
+      If your firm uses AI/ML models to generate or summarise fund performance reporting for investors or regulators, review the outputs for accuracy and bias against FCA expectations on transparency — particularly where models may oversimplify benchmark comparisons.
+
+---
+    </div>
+    </div>
+  </div>
+</div>
+</div>
 <div class="ht-day-group">
   <div class="ht-day-header">
     <span class="ht-day-date">27 November 2026</span>
@@ -39459,7 +39707,7 @@
     <div class="day-sec-label">Case files <span class="ait-dim">(narrative and defender actions on the AI Threats tab)</span></div><ul class="ait-list"><li><a href="#" onclick="advOpenCase('ai-agent-campaigns-against-swiss-critical-infrastructure-ope');return false">AI agent campaigns against Swiss critical infrastructure operators</a> <span class="ait-dim">L3 · 2026-11-25 · relevance 49 · <a href="#" onclick="advJump('adv-rules-ai-agent-campaigns-against-swiss-critical-infrastructure-ope');return false">2 rules</a></span></li><li><a href="#" onclick="advOpenCase('agentic-offensive-framework-attacks-on-uk-internet-facing-se');return false">Agentic Offensive Framework Attacks on UK Internet-Facing Services</a> <span class="ait-dim">L3 · 2026-11-24 · relevance 62 · <a href="#" onclick="advJump('adv-rules-agentic-offensive-framework-attacks-on-uk-internet-facing-se');return false">2 rules</a></span></li><li><a href="#" onclick="advOpenCase('antifox-ai-agents-used-in-aws-credential-theft-and-webshell-');return false">AntiFox AI agents used in AWS credential theft and webshell attacks</a> <span class="ait-dim">L3 · 2026-11-11 · relevance 75 · <a href="#" onclick="advJump('adv-rules-antifox-ai-agents-used-in-aws-credential-theft-and-webshell-');return false">2 rules</a></span></li><li><a href="#" onclick="advOpenCase('artex-ai-used-to-breach-workos-internal-sales-application');return false">ARTEX AI used to breach WorkOS internal sales application</a> <span class="ait-dim">L1 · 2026-11-03 · relevance 35 · <a href="#" onclick="advJump('adv-rules-artex-ai-used-to-breach-workos-internal-sales-application');return false">2 rules</a></span></li><li><a href="#" onclick="advOpenCase('storm-0940-connectwise-supply-chain-attack-using-artex-ai-ag');return false">Storm-0940 ConnectWise supply-chain attack using ARTEX AI agents</a> <span class="ait-dim">L3 · 2026-10-23 · relevance 68 · <a href="#" onclick="advJump('adv-rules-storm-0940-connectwise-supply-chain-attack-using-artex-ai-ag');return false">2 rules</a></span></li><li><a href="#" onclick="advOpenCase('artex-ai-agents-breach-south-korean-banks-exposing-68-000-cu');return false">Artex AI agents breach South Korean banks exposing 68,000 customers</a> <span class="ait-dim">L3 · 2026-10-07 · relevance 53 · <a href="#" onclick="advJump('adv-rules-artex-ai-agents-breach-south-korean-banks-exposing-68-000-cu');return false">2 rules</a></span></li></ul>
   </details>
 </div>
-<div class="adv-card" data-tier="Priority" data-fs="1" data-ukeu="1" data-search="claude / claude code north korean it worker network chinese state-sponsored group unattributed chemical manufacturing critical infrastructure emergency services financial services general public (job seekers) government healthcare human resources internet of things multiple (downstream, via raas customers) multiple (unspecified) physical security political/government recruitment religious institutions social media technology europe north america t1587 t1588 t1595 t1190 t1589 t1087 t1505 t1213 t1041 t1119 t1021 t1585 t1583 t1565 t1596 t1110 t1602 t1078 t1566 t1562 t1547 t1593 t1552 t1083 t1005 t1657 t1491 t1204 t1486 aml.t0054 aml.t0051 aml.t0040 aml.t0048 aml.t0049">
+<div class="adv-card" data-tier="Priority" data-fs="1" data-ukeu="1" data-search="claude / claude code unattributed north korean it worker network chinese state-sponsored group chemical manufacturing critical infrastructure emergency services financial services general public (job seekers) government healthcare human resources internet of things multiple (downstream, via raas customers) multiple (unspecified) physical security political/government recruitment religious institutions social media technology europe north america t1587 t1588 t1595 t1190 t1589 t1087 t1505 t1213 t1041 t1119 t1021 t1585 t1583 t1565 t1596 t1110 t1602 t1078 t1566 t1562 t1547 t1593 t1552 t1083 t1005 t1657 t1491 t1204 t1486 aml.t0054 aml.t0051 aml.t0040 aml.t0048 aml.t0049">
   <div class="adv-head">
     <div class="adv-title">
       <div class="ait-actor-name">Claude / Claude Code</div>
@@ -43112,7 +43360,7 @@ This request is now clearly asking me to help create a functional phishing attac
 
   <div id="tab-glossary" class="tab">
     <input class="glossary-search" type="text"
-           placeholder="Search 1617 terms&#8230;"
+           placeholder="Search 1627 terms&#8230;"
            oninput="searchGlossary(this.value)"/>
     <div id="glossary-content">
       <div class="glossary-letter">$</div>
@@ -43120,6 +43368,11 @@ This request is now clearly asking me to help create a functional phishing attac
   <div class="glossary-term">$wpdb-&gt;insert() (Raw Database Write)</div>
   <div class="glossary-def">A WordPress function that writes data directly to the database, and when used without passing values through sanitisation functions first, can store attacker-controlled content that is later served to users.</div>
   <div class="glossary-context"><span class="ctx-label">FinServ context:</span> Financial services firms running WordPress-based customer portals or marketing sites should audit all database write operations to ensure input is sanitised before storage, preventing stored XSS attacks that could steal session tokens from logged-in users.</div><div class="glossary-meta">First seen: 23 July 2026</div>
+</div><div class="glossary-letter">.</div>
+<div class="glossary-item">
+  <div class="glossary-term">.pth.tar File (Crafted Model File)</div>
+  <div class="glossary-def">A file format used to save PyTorch machine learning model weights that, when maliciously crafted, can embed code that executes automatically when the file is loaded.</div>
+  <div class="glossary-context"><span class="ctx-label">FinServ context:</span> A financial institution loading a third-party AI credit-scoring or fraud-detection model in this format could unknowingly execute attacker-controlled code with the privileges of the system running the model.</div><div class="glossary-meta">First seen: 30 November 2026</div>
 </div><div class="glossary-letter">4</div>
 <div class="glossary-item">
   <div class="glossary-term">4EverAble2Shell (Zero-Day Nomenclature)</div>
@@ -43922,6 +44175,11 @@ This request is now clearly asking me to help create a functional phishing attac
   <div class="glossary-context"><span class="ctx-label">FinServ context:</span> Exposed credentials to AWS GovCloud accounts represent a critical risk because they grant highly privileged access to secure government or regulated infrastructure.</div><div class="glossary-meta">First seen: 19 May 2026</div>
 </div>
 <div class="glossary-item">
+  <div class="glossary-term">AWS Key Exposure (via Cloud Account Breach)</div>
+  <div class="glossary-def">A security incident where an attacker who gains access to a cloud account is able to steal API credentials that grant programmatic access to that organisation's cloud infrastructure and data.</div>
+  <div class="glossary-context"><span class="ctx-label">FinServ context:</span> Financial firms storing customer data or running core services on AWS must treat exposed access keys as a critical incident, as they can allow an attacker to read, copy, or destroy regulated data at scale.</div><div class="glossary-meta">First seen: 30 November 2026</div>
+</div>
+<div class="glossary-item">
   <div class="glossary-term">Azure Storage Explorer</div>
   <div class="glossary-def">A Microsoft desktop tool used to browse, manage, and transfer data stored in Azure cloud storage accounts.</div>
   <div class="glossary-context"><span class="ctx-label">FinServ context:</span> Financial services teams using Azure Storage Explorer to manage regulatory data, backups, or customer files could be exposed to privilege escalation attacks if an attacker can inject malicious content through a cross-site scripting vulnerability in the tool.</div><div class="glossary-meta">First seen: 12 August 2026</div>
@@ -44005,6 +44263,11 @@ This request is now clearly asking me to help create a functional phishing attac
   <div class="glossary-term">BeyondTrust Privileged Remote Access (PRA)</div>
   <div class="glossary-def">Enterprise software used by IT and security teams to control and monitor privileged access to systems remotely, commonly deployed in large organisations to manage third-party vendor access.</div>
   <div class="glossary-context"><span class="ctx-label">FinServ context:</span> Critical authentication bypass flaws in BeyondTrust PRA are particularly dangerous for financial services firms where third-party suppliers regularly access sensitive internal systems under vendor management agreements.</div><div class="glossary-meta">First seen: 07 July 2026</div>
+</div>
+<div class="glossary-item">
+  <div class="glossary-term">BGP Hijacking</div>
+  <div class="glossary-def">Border Gateway Protocol hijacking is an attack where a malicious actor falsely announces ownership of IP address ranges to redirect internet traffic through their own systems.</div>
+  <div class="glossary-context"><span class="ctx-label">FinServ context:</span> A BGP hijacking attack was used to redirect Bitcoin mining traffic, meaning transaction rewards were diverted away from legitimate miners — a technique that could also be used to intercept financial data flows between institutions.</div><div class="glossary-meta">First seen: 30 November 2026</div>
 </div>
 <div class="glossary-item">
   <div class="glossary-term">Big Game Hunting</div>
@@ -44745,6 +45008,11 @@ This request is now clearly asking me to help create a functional phishing attac
   <div class="glossary-term">Continuous Compliance Evidence</div>
   <div class="glossary-def">Automatically and continuously collected proof that an organisation's systems and processes meet regulatory or security framework requirements, rather than gathering evidence manually at audit time.</div>
   <div class="glossary-context"><span class="ctx-label">FinServ context:</span> Agentic AI tools that automate continuous compliance evidence collection are increasingly relevant to UK financial firms needing to demonstrate ongoing adherence to frameworks such as DORA or FCA operational resilience rules.</div><div class="glossary-meta">First seen: 23 November 2026</div>
+</div>
+<div class="glossary-item">
+  <div class="glossary-term">Continuous Compliance Evidence Automation</div>
+  <div class="glossary-def">The use of software agents that automatically collect proof of regulatory compliance from existing IT systems and map it to multiple frameworks, removing the need for manual evidence gathering.</div>
+  <div class="glossary-context"><span class="ctx-label">FinServ context:</span> UK financial services firms subject to overlapping regimes such as DORA, FCA operational resilience rules, and PCI-DSS can use agentic compliance tools to reduce audit preparation time and avoid duplicate work across frameworks.</div><div class="glossary-meta">First seen: 30 November 2026</div>
 </div>
 <div class="glossary-item">
   <div class="glossary-term">Continuous Compliance Validation</div>
@@ -46667,6 +46935,11 @@ This request is now clearly asking me to help create a functional phishing attac
   <div class="glossary-context"><span class="ctx-label">FinServ context:</span> JadePuffer represents a new class of threat for financial services firms because it demonstrates that AI agents can autonomously carry out the full lifecycle of a ransomware attack, compressing the window available for detection and response to near zero.</div><div class="glossary-meta">First seen: 13 July 2026</div>
 </div>
 <div class="glossary-item">
+  <div class="glossary-term">Java Memory Corruption (OpenJDK Runtime)</div>
+  <div class="glossary-def">A vulnerability in the Java runtime environment where malformed input causes the program</div>
+  
+</div>
+<div class="glossary-item">
   <div class="glossary-term">Java4Shell</div>
   <div class="glossary-def">A nickname given to a critical heap-based buffer overflow vulnerability in OpenJDK's hardware-accelerated Base64 decoder that allows unauthenticated remote code execution.</div>
   <div class="glossary-context"><span class="ctx-label">FinServ context:</span> Because Java underpins a huge proportion of UK financial services middleware, trading platforms, and core banking systems, Java4Shell represents a wide attack surface requiring urgent patching prioritisation.</div><div class="glossary-meta">First seen: 18 November 2026</div>
@@ -48347,6 +48620,11 @@ This request is now clearly asking me to help create a functional phishing attac
   <div class="glossary-context"><span class="ctx-label">FinServ context:</span> The Gigabyte Control Center vulnerability allowed authenticated local attackers to send IOCTL commands through a driver to arbitrarily read and write physical memory, achieving kernel-level privileges on a machine — a serious risk on any financial services workstation.</div><div class="glossary-meta">First seen: 13 July 2026</div>
 </div>
 <div class="glossary-item">
+  <div class="glossary-term">Pickle \_\_reduce\_\_ Gadget</div>
+  <div class="glossary-def">A technique embedded inside a serialised Python object that forces the Python runtime to execute attacker-specified code the moment the object is deserialised.</div>
+  <div class="glossary-context"><span class="ctx-label">FinServ context:</span> AI and data engineering teams at banks or insurers who load externally sourced model checkpoints are vulnerable if they do not restrict deserialization to trusted sources only.</div><div class="glossary-meta">First seen: 30 November 2026</div>
+</div>
+<div class="glossary-item">
   <div class="glossary-term">Pig Butchering</div>
   <div class="glossary-def">A type of fraud where scammers build long-term romantic or investment relationships with victims before convincing them to make increasingly large financial investments in fake schemes.</div>
   <div class="glossary-context"><span class="ctx-label">FinServ context:</span> Financial firms must monitor for customers being manipulated into transferring large sums to cryptocurrency platforms or investment accounts as part of pig butchering schemes.</div><div class="glossary-meta">First seen: 22 March 2026</div>
@@ -48500,6 +48778,11 @@ This request is now clearly asking me to help create a functional phishing attac
   <div class="glossary-term">Private Markets / Private Credit</div>
   <div class="glossary-def">Investment in assets such as loans or company equity that are</div>
   
+</div>
+<div class="glossary-item">
+  <div class="glossary-term">PrivateGPT Authentication Bypass</div>
+  <div class="glossary-def">A misconfiguration vulnerability where an API authentication setting can be manipulated remotely to disable login checks entirely, granting unauthenticated access.</div>
+  <div class="glossary-context"><span class="ctx-label">FinServ context:</span> Financial firms deploying self-hosted private LLM environments to protect customer data must validate that authentication cannot be disabled through exposed configuration parameters.</div><div class="glossary-meta">First seen: 30 November 2026</div>
 </div>
 <div class="glossary-item">
   <div class="glossary-term">Privilege Escalation</div>
@@ -50242,6 +50525,11 @@ This request is now clearly asking me to help create a functional phishing attac
   <div class="glossary-context"><span class="ctx-label">FinServ context:</span> In financial services AI deployments, enabling tool_mode on components that make HTTP requests without strict validation can allow prompt injection attacks to reach internal systems holding customer account data.</div><div class="glossary-meta">First seen: 01 July 2026</div>
 </div>
 <div class="glossary-item">
+  <div class="glossary-term">torch.load() with weights_only=False</div>
+  <div class="glossary-def">A Python function that loads a saved machine learning model file and, when the weights_only flag is disabled, also executes any arbitrary code embedded in that file.</div>
+  <div class="glossary-context"><span class="ctx-label">FinServ context:</span> AI development teams in financial services that load externally sourced models without restricting this flag are exposed to supply chain attacks via maliciously crafted model files.</div><div class="glossary-meta">First seen: 30 November 2026</div>
+</div>
+<div class="glossary-item">
   <div class="glossary-term">TOTP (Time-Based One-Time Password)</div>
   <div class="glossary-def">A temporary numeric code generated by an authenticator app that refreshes every 30 seconds and is used as a second factor to prove identity during login.</div>
   <div class="glossary-context"><span class="ctx-label">FinServ context:</span> A vulnerability that allows an attacker to silently enrol their own TOTP device on a victim's account could let them bypass two-factor authentication on a trading platform.</div><div class="glossary-meta">First seen: 05 October 2026</div>
@@ -50455,6 +50743,11 @@ This request is now clearly asking me to help create a functional phishing attac
   <div class="glossary-term">Unauthorised Financial Promotion</div>
   <div class="glossary-def">Marketing or advertising of a financial product or service that has not been approved by an FCA-authorised person, which is a criminal offence in the UK.</div>
   <div class="glossary-context"><span class="ctx-label">FinServ context:</span> Social media posts by finfluencers promoting investments without FCA authorisation constitute unauthorised financial promotions, exposing both the promoter and any associated firms to criminal prosecution and regulatory sanction.</div><div class="glossary-meta">First seen: 24 April 2026</div>
+</div>
+<div class="glossary-item">
+  <div class="glossary-term">Unauthorised FX Promotion (Financial Promotion Offence)</div>
+  <div class="glossary-def">The criminal act of communicating an invitation or inducement to participate in a financial activity — such as foreign exchange trading — without being authorised by the FCA or having approval from an authorised firm.</div>
+  <div class="glossary-context"><span class="ctx-label">FinServ context:</span> Social media influencers promoting CFD or forex trading products to retail followers without FCA authorisation commit a criminal offence under the Financial Services and Markets Act 2000, as demonstrated by the Chalmers and Agbodza prosecutions.</div><div class="glossary-meta">First seen: 30 November 2026</div>
 </div>
 <div class="glossary-item">
   <div class="glossary-term">Unauthorised FX Trading Scheme</div>
@@ -51012,6 +51305,11 @@ This request is now clearly asking me to help create a functional phishing attac
   <div class="glossary-context"><span class="ctx-label">FinServ context:</span> Financial software developers using tools like OpenClaw could unknowingly execute malicious code when workspace plugins are automatically loaded from untrusted repositories containing trading algorithms or banking applications.</div><div class="glossary-meta">First seen: 01 April 2026</div>
 </div>
 <div class="glossary-item">
+  <div class="glossary-term">WP Rocket Caching Plugin RCE</div>
+  <div class="glossary-def">A critical vulnerability in a widely-used WordPress performance plugin that allows an attacker to run arbitrary PHP code on the web server without authorisation.</div>
+  <div class="glossary-context"><span class="ctx-label">FinServ context:</span> Financial services firms running WordPress for investor portals, marketing sites, or client-facing content must treat critical plugin vulnerabilities as high-priority patches due to the reputational and data-breach risk.</div><div class="glossary-meta">First seen: 30 November 2026</div>
+</div>
+<div class="glossary-item">
   <div class="glossary-term">wp_capabilities / wp_user_level</div>
   <div class="glossary-def">WordPress database fields that store what roles and permission levels a user account holds, determining everything that user is allowed to do on the site.</div>
   <div class="glossary-context"><span class="ctx-label">FinServ context:</span> Any financial services WordPress deployment that allows external users to register accounts must protect these fields from unauthorised writes, since overwriting them is the primary method attackers use to self-escalate to administrator access.</div>
@@ -51208,7 +51506,7 @@ This request is now clearly asking me to help create a functional phishing attac
 </main>
 
 <footer>
-  Built automatically by Vigil &middot; 30 November 2026 18:38 UTC &middot;
+  Built automatically by Vigil &middot; 30 November 2026 20:06 UTC &middot;
   <a href="https://github.com/NebulaForgeRift/cti-digest">cti-digest</a>
 </footer>
 
