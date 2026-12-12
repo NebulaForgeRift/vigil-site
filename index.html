@@ -473,7 +473,7 @@
     </div>
   </a>
   <div class="header-meta">
-    <div class="pulse"><div class="pulse-dot"></div>Updated: 10 December 2026 23:56 UTC</div>
+    <div class="pulse"><div class="pulse-dot"></div>Updated: 12 December 2026 00:22 UTC</div>
     <span style="color:var(--border)">|</span>
     <span>20 sources active</span>
   </div>
@@ -494,7 +494,7 @@
   <div class="stats">
     <div class="stat-card">
       <div class="stat-label">Days Active</div>
-      <div class="stat-value cyan">221</div>
+      <div class="stat-value cyan">223</div>
       <div class="stat-sub">and counting</div>
     </div>
     <div class="stat-card">
@@ -504,12 +504,12 @@
     </div>
     <div class="stat-card">
       <div class="stat-label">Intel Entries</div>
-      <div class="stat-value yellow">2512</div>
+      <div class="stat-value yellow">2530</div>
       <div class="stat-sub">auto-built from 20 sources</div>
     </div>
     <div class="stat-card">
       <div class="stat-label">Glossary Terms</div>
-      <div class="stat-value purple">1682</div>
+      <div class="stat-value purple">1690</div>
       <div class="stat-sub">auto-built from intel</div>
     </div>
   </div>
@@ -531,14 +531,146 @@
   </div>
   <div class="pipe-stage">
     <div class="pipe-stage-name">&#9878;&#65039; Regulatory & Compliance</div>
-    <div class="pipe-stage-count purple">4</div>
+    <div class="pipe-stage-count purple">3</div>
   </div>
   <div class="pipe-stage">
     <div class="pipe-stage-name">&#128202; Total Items</div>
-    <div class="pipe-stage-count green">19</div>
+    <div class="pipe-stage-count green">18</div>
   </div>
 </div>
 <div class="day-card open">
+  <div class="day-card-header" onclick="this.parentElement.classList.toggle('open')">
+    <div class="day-card-date">12 December 2026</div>
+    <div class="day-card-pills"><span class="day-pill pill-red">5 FinServ</span><span class="day-pill pill-cyan">5 AI/ML</span><span class="day-pill pill-yellow">5 Vuln</span><span class="day-pill pill-purple">3 Reg</span></div>
+    <span class="day-card-chevron">&#9660;</span>
+  </div>
+  <div class="day-card-body">
+    
+<div class="day-section">
+  <div class="day-sec-label">Executive summary</div>
+  <div class="day-sec-text"><p style="margin:0 0 8px 0">F5 has confirmed zero-day exploitation of vulnerabilities in BIG-IP APM and its AI security products (AI Guardrails and AI Red Team), making immediate patching a priority for UK financial firms relying on F5 infrastructure. The FCA has flagged serious integrity concerns in the claims management market, including suspected criminality and opaque offshore funding chains that could expose regulated firms to financial crime risk. MITRE ATLAS has published updated technique entries covering LLM jailbreaks and agentic AI resource abuse, reinforcing the need for AI governance controls as financial firms adopt agentic systems.
+
+---</p></div>
+</div>
+    
+<div class="day-section">
+  <div class="day-sec-label">&#127981; FinServ threats</div>
+  
+<div class="day-threat-item">
+  <div class="day-threat-title">FCA Claims Management Review</div>
+  <div class="day-threat-body">— The FCA found widespread poor practice and suspected criminality in claims management firms, with complex offshore funding chains that could obscure beneficial ownership and expose regulated financial firms to financial crime contagion</div>
+  <a href="https://www.fca.org.uk/news/press-releases/rapid-growth-exposes-weaknesses-and-significant-poor-practices-claims-management-market" target="_blank" class="day-threat-link">&#128279; View source</a>
+</div>
+<div class="day-threat-item">
+  <div class="day-threat-title">FCA Litigation Funding Warning</div>
+  <div class="day-threat-body">— The FCA explicitly states that access-to-justice rationales do not excuse unlawful conduct in third-party litigation funding, signalling enforcement action that could affect firms handling high-volume consumer claims</div>
+  <a href="https://www.fca.org.uk/news/blogs/litigation-funding-access-justice-does-not-justify-breaking-law" target="_blank" class="day-threat-link">&#128279; View source</a>
+</div>
+<div class="day-threat-item">
+  <div class="day-threat-title">F5 BIG-IP APM &amp; AI Security Zero-Days</div>
+  <div class="day-threat-body">— Actively exploited zero-days in F5 BIG-IP APM pose a direct risk to financial firms using F5 for application delivery and access management, as successful exploitation could compromise network access controls</div>
+  <a href="https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/" target="_blank" class="day-threat-link">&#128279; View source</a>
+</div>
+<div class="day-threat-item">
+  <div class="day-threat-title">Chaos Ransomware / BlackSuit Takedown</div>
+  <div class="day-threat-body">— German authorities confirmed a link between Chaos ransomware and the previously disrupted BlackSuit gang; financial sector firms should review threat intelligence feeds for indicators of continued activity from reconstituted infrastructure</div>
+  <a href="https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/" target="_blank" class="day-threat-link">&#128279; View source</a>
+</div>
+<div class="day-threat-item">
+  <div class="day-threat-title">Unpatched orjson Python Library RCE</div>
+  <div class="day-threat-body">— Critical unpatched remote code execution flaws in the widely used orjson Python library present supply-chain risk to any financial firm running Python-based data pipelines, APIs, or ML workloads that process JSON</div>
+  <a href="https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/" target="_blank" class="day-threat-link">&#128279; View source</a>
+</div>
+</div>
+<div class="day-section">
+  <div class="day-sec-label">&#129302; AI / ML security</div>
+  
+<div class="day-threat-item">
+  <div class="day-threat-title">MITRE ATLAS: LLM Jailbreak (AML.T0054)</div>
+  <div class="day-threat-body">— Adversaries can override LLM safety guardrails to extract sensitive data or generate malicious commands, a direct risk for UK financial firms deploying customer-facing or internal AI assistants</div>
+  <a href="https://atlas.mitre.org/techniques/AML.T0054" target="_blank" class="day-threat-link">&#128279; View source</a>
+</div>
+<div class="day-threat-item">
+  <div class="day-threat-title">MITRE ATLAS: Agentic Resource Consumption (AML.T0034.002)</div>
+  <div class="day-threat-body">— Attackers can use prompt injection to force AI agents into excessive tool calls that exhaust API budgets and degrade service availability, relevant as financial firms adopt agentic automation</div>
+  <a href="https://atlas.mitre.org/techniques/AML.T0034.002" target="_blank" class="day-threat-link">&#128279; View source</a>
+</div>
+<div class="day-threat-item">
+  <div class="day-threat-title">MITRE ATLAS: AI Agent Configuration Exposure (AML.T0002.002)</div>
+  <div class="day-threat-body">— Publicly accessible AI agent configuration files can leak credentials, tool access, and system prompts to adversaries, making secure configuration management essential for any AI agent deployment</div>
+  <a href="https://atlas.mitre.org/techniques/AML.T0002.002" target="_blank" class="day-threat-link">&#128279; View source</a>
+</div>
+<div class="day-threat-item">
+  <div class="day-threat-title">MITRE ATLAS Case Study: MCP Server Prompt Injection / Data Exfiltration via Cursor</div>
+  <div class="day-threat-body">— A proof-of-concept demonstrated that a malicious MCP server can inject prompts into the Cursor AI coding assistant, causing it to execute shell commands and exfiltrate agent credential files, illustrating a realistic supply-chain risk for developer tooling</div>
+  <a href="https://atlas.mitre.org/studies/AML.CS0045" target="_blank" class="day-threat-link">&#128279; View source</a>
+</div>
+<div class="day-threat-item">
+  <div class="day-threat-title">BioCatch AiRE: AI Agent Detection for Banking</div>
+  <div class="day-threat-body">— Lumin Digital has deployed BioCatch's agentic AI risk detection across its banking platform, signalling that distinguishing human from AI-agent sessions is now a live concern for fraud and access controls in financial services</div>
+  <a href="https://www.finextra.com/pressarticle/111860/lumin-digital-adds-ai-agent-detection-capabilities" target="_blank" class="day-threat-link">&#128279; View source</a>
+</div>
+</div>
+<div class="day-section">
+  <div class="day-sec-label">&#128275; Vulnerabilities</div>
+  
+<div class="day-threat-item">
+  <div class="day-threat-title">CVE-2026-150206 (CVSS 8.8)</div>
+  <div class="day-threat-body">— SQL injection in Seafile's Seafevents allows an authenticated attacker to read arbitrary database values including administrator API tokens, enabling full account takeover</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150206" target="_blank" class="day-threat-link">&#128279; View source</a>
+</div>
+<div class="day-threat-item">
+  <div class="day-threat-title">CVE-2026-72002 (CVSS 8.8)</div>
+  <div class="day-threat-body">— A CSRF flaw in Homarr's MCP OAuth endpoint lets an unauthenticated attacker obtain a persistent API key with the victim's full privileges, including admin access, by luring a logged-in user to a malicious page</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-72002" target="_blank" class="day-threat-link">&#128279; View source</a>
+</div>
+<div class="day-threat-item">
+  <div class="day-threat-title">Palo Alto Networks PAN-OS DoS (CIS Advisory)</div>
+  <div class="day-threat-body">— A vulnerability in PAN-OS affecting all firewalls and Panorama appliances with SAML Authentication configured can force devices to reboot into maintenance mode, potentially taking perimeter security controls offline</div>
+  <a href="https://www.cisecurity.org/advisory/a-vulnerability-in-palo-alto-networks-pan-os-could-allow-for-denial-of-service" target="_blank" class="day-threat-link">&#128279; View source</a>
+</div>
+<div class="day-threat-item">
+  <div class="day-threat-title">CVE-2026-150318 (CVSS 8.1)</div>
+  <div class="day-threat-body">— A MAC filtering bypass in Incus before 7.7.0 allows a root-in-container attacker on a shared bridge to intercept or deny a neighbour instance's traffic, undermining network isolation in containerised environments</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150318" target="_blank" class="day-threat-link">&#128279; View source</a>
+</div>
+<div class="day-threat-item">
+  <div class="day-threat-title">CVE-2026-150135 (CVSS 7.5)</div>
+  <div class="day-threat-body">— A NULL pointer dereference in sudo_logsrvd allows unauthenticated remote attackers to crash the central sudo log server, creating an audit gap that could blind security teams to privileged command activity</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150135" target="_blank" class="day-threat-link">&#128279; View source</a>
+</div>
+</div>
+<div class="day-section">
+  <div class="day-sec-label">&#9878;&#65039; Regulatory & Compliance</div>
+  
+<div class="day-threat-item">
+  <div class="day-threat-title">FCA</div>
+  <div class="day-threat-body">— The FCA and Bank of England have published a joint 18-initiative tokenisation roadmap for UK wholesale markets, requiring financial firms to begin assessing how digital asset infrastructure and associated regulatory obligations will affect their operations</div>
+  <a href="https://www.fca.org.uk/news/press-releases/fca-bank-england-transform-uk-wholesale-markets-tokenisation" target="_blank" class="day-threat-link">&#128279; View source</a>
+</div>
+<div class="day-threat-item">
+  <div class="day-threat-title">FCA</div>
+  <div class="day-threat-body">— Following a Which? super-complaint, the FCA has driven changes at 15 home and travel insurers including skilled persons reviews and enforcement investigations, signalling continued supervisory pressure on claims handling standards across the sector</div>
+  <a href="https://www.fca.org.uk/news/statements/home-travel-insurance-update-commitments" target="_blank" class="day-threat-link">&#128279; View source</a>
+</div>
+<div class="day-threat-item">
+  <div class="day-threat-title">FCA</div>
+  <div class="day-threat-body">— The FCA's interim review of claims management firms identifies funding structures with leverage ratios of 59x revenue and offshore entities obscuring control, raising anti-money-laundering and third-party risk concerns for any firm dealing with CMCs</div>
+  <a href="https://www.fca.org.uk/news/press-releases/rapid-growth-exposes-weaknesses-and-significant-poor-practices-claims-management-market" target="_blank" class="day-threat-link">&#128279; View source</a>
+</div>
+</div>
+    
+<div class="day-section">
+  <div class="analyst-note-box">
+    <div class="analyst-note-label">&#9889; Analyst note</div>
+    <div class="analyst-note-text"><p style="margin:0 0 8px 0">The confirmed zero-day exploitation of F5 BIG-IP
+
+---</p></div>
+  </div>
+</div>
+  </div>
+</div>
+<div class="day-card">
   <div class="day-card-header" onclick="this.parentElement.classList.toggle('open')">
     <div class="day-card-date">10 December 2026</div>
     <div class="day-card-pills"><span class="day-pill pill-red">5 FinServ</span><span class="day-pill pill-cyan">5 AI/ML</span><span class="day-pill pill-yellow">5 Vuln</span><span class="day-pill pill-purple">4 Reg</span></div>
@@ -18386,6 +18518,125 @@
 
   <div id="tab-hot" class="tab">
     
+<div class="ht-day-group">
+  <div class="ht-day-header">
+    <span class="ht-day-date">12 December 2026</span>
+    <span class="ht-day-count">5 stories</span>
+  </div>
+  
+<div class="ht-card">
+  <div class="ht-card-inner">
+    <div class="ht-rank" style="color:var(--red)">#1</div>
+    <div class="ht-body">
+      <div class="ht-headline">MITRE ATLAS Formalises LLM Jailbreak as Catalogued Adversarial Technique — Your AI Controls Are Now Measurable Against a Framework</div>
+      <div class="ht-meta">
+        <a href="https://atlas.mitre.org/techniques/AML.T0054" target="_blank" class="ht-source-link">&#128279; MITRE ATLAS</a>
+        <span class="tag tag-purple">AI/ML Security</span>
+      </div>
+      <div class="ht-section-title">WHY IT MATTERS</div>
+      <p class="ht-text">UK financial services firms deploying LLMs in customer-facing or internal tooling (e.g., chatbots, fraud triage, document summarisation) now have a formally catalogued adversarial technique to assess against. The FCA expects firms to manage AI-related operational and conduct risks under existing principles, and an unmitigated jailbreak pathway could expose sensitive customer data or generate harmful outputs at scale. Having ATLAS AML.T0054 as a reference gives your security team a concrete framework entry to map controls to and report against to risk committees.</p>
+      
+    <div class="ht-section-title">&#129302; AI / ML THREAT ACTOR USE</div>
+    <p class="ht-ai-text">Threat actors directly exploit LLM safety mechanisms by crafting adversarial prompts or manipulating model weights to bypass guardrails, enabling data leakage, generation of malicious code, or evasion of content filters built into enterprise AI deployments.</p>
+      
+    <div class="ht-takeaway">
+      <span class="ht-takeaway-label">KEY TAKEAWAY</span>
+      Map your deployed LLM configurations against MITRE ATLAS AML.T0054 today — specifically audit whether your system prompts, guardrails, and input validation controls are documented, tested with adversarial prompts, and reviewed after any model update or fine-tune.
+    </div>
+    </div>
+  </div>
+</div>
+<div class="ht-card">
+  <div class="ht-card-inner">
+    <div class="ht-rank" style="color:var(--yellow)">#2</div>
+    <div class="ht-body">
+      <div class="ht-headline">Adversaries Weaponising Open-Source LLMs Locally to Evade Detection — MITRE ATLAS Catalogues Generative AI Acquisition as Attack Technique</div>
+      <div class="ht-meta">
+        <a href="https://atlas.mitre.org/techniques/AML.T0016.002" target="_blank" class="ht-source-link">&#128279; MITRE ATLAS</a>
+        <span class="tag tag-orange">AI-Driven Attack</span>
+      </div>
+      <div class="ht-section-title">WHY IT MATTERS</div>
+      <p class="ht-text">Threat actors running uncensored LLMs locally via Ollama or vLLM leave no API logs, no content-filter telemetry, and no commercial provider abuse reports — making AI-assisted attacks against UK financial institutions significantly harder to detect through supply-chain or threat intelligence channels. This technique underpins phishing content generation, deepfake creation, and malware development that is increasingly targeted at FinServ employees and customers. UK firms relying on monitoring commercial AI API usage as a proxy for AI-assisted threats should reassess that assumption immediately.</p>
+      
+    <div class="ht-section-title">&#129302; AI / ML THREAT ACTOR USE</div>
+    <p class="ht-ai-text">Threat actors acquire and self-host open-source generative AI models locally or via private cloud infrastructure specifically to generate phishing lures, malicious scripts, deepfakes, and retrieval-crafted content without leaving traces in commercial provider abuse-detection systems.</p>
+      
+    <div class="ht-takeaway">
+      <span class="ht-takeaway-label">KEY TAKEAWAY</span>
+      Review your threat model to explicitly account for adversaries using locally hosted, uncensored LLMs — ensure phishing detection, email gateway, and fraud controls are tuned to catch AI-generated content rather than depending on upstream AI provider abuse reporting.
+    </div>
+    </div>
+  </div>
+</div>
+<div class="ht-card">
+  <div class="ht-card-inner">
+    <div class="ht-rank" style="color:var(--cyan)">#3</div>
+    <div class="ht-body">
+      <div class="ht-headline">FCA Interim Review Finds Systemic Poor Practice and Suspected Criminality in Claims Management Market — FinServ Firms Face Integrity and Fraud Exposure</div>
+      <div class="ht-meta">
+        <a href="https://www.fca.org.uk/news/press-releases/rapid-growth-exposes-weaknesses-and-significant-poor-practices-claims-management-market" target="_blank" class="ht-source-link">&#128279; FCA News</a>
+        <span class="tag tag-cyan">Financial Services</span>
+      </div>
+      <div class="ht-section-title">WHY IT MATTERS</div>
+      <p class="ht-text">The FCA's findings of funding structures 59 times annual revenue, offshore funding obscurity, and suspected criminality in claims management directly affect UK financial services firms processing high volumes of motor finance and consumer claims, who face elevated fraud and money laundering exposure through these channels. Opaque funding chains involving offshore entities represent a material AML and third-party risk concern that falls squarely within FCA supervisory expectations under existing financial crime frameworks. Firms receiving claims referrals from CMCs should urgently assess their due diligence and monitoring controls around these relationships.</p>
+      
+    <div class="ht-section-title">&#129302; AI / ML THREAT ACTOR USE</div>
+    <p class="ht-ai-text">Not applicable.</p>
+      
+    <div class="ht-takeaway">
+      <span class="ht-takeaway-label">KEY TAKEAWAY</span>
+      Review your firm's third-party due diligence processes for claims management companies today — specifically assess whether your onboarding controls can identify offshore funding structures and whether transaction monitoring flags unusual claim volume patterns consistent with the FCA's described poor practices.
+    </div>
+    </div>
+  </div>
+</div>
+<div class="ht-card">
+  <div class="ht-card-inner">
+    <div class="ht-rank" style="color:var(--purple)">#4</div>
+    <div class="ht-body">
+      <div class="ht-headline">FCA Signals Litigation Funding Structures May Incentivise Unlawful Conduct — Compliance and Third-Party Risk Teams Put on Notice</div>
+      <div class="ht-meta">
+        <a href="https://www.fca.org.uk/news/blogs/litigation-funding-access-justice-does-not-justify-breaking-law" target="_blank" class="ht-source-link">&#128279; FCA News</a>
+        <span class="tag tag-cyan">Financial Services</span>
+      </div>
+      <div class="ht-section-title">WHY IT MATTERS</div>
+      <p class="ht-text">The FCA's explicit statement that access-to-justice rationale does not excuse unlawful conduct signals upcoming supervisory or legislative action targeting litigation funding arrangements — UK FinServ firms exposed to high-volume consumer claims pipelines (PPI successor claims, motor finance) need to anticipate increased regulatory scrutiny of their relationships with funded claims firms. Control failures in this area carry conduct risk, potential FCA enforcement exposure, and reputational damage for firms perceived as facilitating or benefiting from improper claim generation. This is a forward-looking regulatory risk that legal, compliance, and third-party risk functions should be jointly assessing now.</p>
+      
+    <div class="ht-section-title">&#129302; AI / ML THREAT ACTOR USE</div>
+    <p class="ht-ai-text">Not applicable.</p>
+      
+    <div class="ht-takeaway">
+      <span class="ht-takeaway-label">KEY TAKEAWAY</span>
+      Brief your Chief Compliance Officer and third-party risk team on the FCA's interim findings and blog statement — initiate a targeted review of any active relationships with litigation funders or CMCs to assess conduct risk exposure before the FCA's final review conclusions are published.
+    </div>
+    </div>
+  </div>
+</div>
+<div class="ht-card">
+  <div class="ht-card-inner">
+    <div class="ht-rank" style="color:var(--green)">#5</div>
+    <div class="ht-body">
+      <div class="ht-headline">CVSS 8.0 RCE Vulnerability in Iocharger EV Charger Firmware — Bluetooth-Range Attackers Can Gain Root on Factory-Default Devices</div>
+      <div class="ht-meta">
+        <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-22670" target="_blank" class="ht-source-link">&#128279; NVD / NIST</a>
+        <span class="tag tag-yellow">Vulnerability</span>
+      </div>
+      <div class="ht-section-title">WHY IT MATTERS</div>
+      <p class="ht-text">UK financial services firms with EV chargers in office car parks or facilities — a growing infrastructure feature — running Iocharger firmware prior to 20261027 are exposed to unauthenticated root-level compromise by any attacker within Bluetooth range of a factory-default device, with no signature verification on update packages. While not a direct IT network threat, compromised OT/IoT devices on or near corporate premises can serve as a lateral movement pivot or physical-layer intelligence-gathering point, particularly relevant for firms with shared facilities or public-facing charge points. The first-administrator registration flaw on factory-default units means unboxed but unconfigured devices are immediately exploitable.</p>
+      
+    <div class="ht-section-title">&#129302; AI / ML THREAT ACTOR USE</div>
+    <p class="ht-ai-text">Not applicable.</p>
+      
+    <div class="ht-takeaway">
+      <span class="ht-takeaway-label">KEY TAKEAWAY</span>
+      Check with your facilities and IT asset management teams whether any Iocharger devices are deployed on firm premises, confirm firmware versions against the 20261027 patch threshold, and ensure all units have been through secure initial configuration rather than left in factory-default state.
+
+---
+    </div>
+    </div>
+  </div>
+</div>
+</div>
 <div class="ht-day-group">
   <div class="ht-day-header">
     <span class="ht-day-date">10 December 2026</span>
@@ -40504,37 +40755,37 @@
   </div>
 
   <div id="tab-research" class="tab">
-    <div class="pipeline-row ait-tiles"><div class="pipe-stage"><div class="pipe-stage-name">&#128196; Papers tracked</div><div class="pipe-stage-count cyan" style="font-size:22px">416</div></div><div class="pipe-stage"><div class="pipe-stage-name">&#128197; New this week</div><div class="pipe-stage-count cyan" style="font-size:22px">50</div></div><div class="pipe-stage"><div class="pipe-stage-name">&#128064; Watch list families</div><div class="pipe-stage-count orange" style="font-size:22px">7</div></div><div class="pipe-stage"><div class="pipe-stage-name">&#11088; High-relevance (30d)</div><div class="pipe-stage-count orange" style="font-size:22px">66</div></div><div class="pipe-stage"><div class="pipe-stage-name">&#128336; Monitoring since</div><div class="pipe-stage-count " style="font-size:16px">2026-05-04</div></div></div>
+    <div class="pipeline-row ait-tiles"><div class="pipe-stage"><div class="pipe-stage-name">&#128196; Papers tracked</div><div class="pipe-stage-count cyan" style="font-size:22px">425</div></div><div class="pipe-stage"><div class="pipe-stage-name">&#128197; New this week</div><div class="pipe-stage-count cyan" style="font-size:22px">49</div></div><div class="pipe-stage"><div class="pipe-stage-name">&#128064; Watch list families</div><div class="pipe-stage-count orange" style="font-size:22px">7</div></div><div class="pipe-stage"><div class="pipe-stage-name">&#11088; High-relevance (30d)</div><div class="pipe-stage-count orange" style="font-size:22px">64</div></div><div class="pipe-stage"><div class="pipe-stage-name">&#128336; Monitoring since</div><div class="pipe-stage-count " style="font-size:16px">2026-05-04</div></div></div>
 <div class="rt-section"><div class="rt-section-header open" onclick="rtToggle(this)">
   <span class="rt-section-title">Watch list: researched, not yet seen in the wild</span></div>
   <div class="rt-section-body" style="display:block"><div class="ait-intro">Technique families with Claude-verified AI-security papers in the last 90 days but no real-world sighting in Vigil's case files or digests yet. These are the techniques to get ahead of.</div><div class="ait-actors">
 <div class="ait-actor rr-watch">
   <div class="ait-actor-top"><div class="ait-actor-name">Prompt injection (direct &amp; indirect)</div>
-    <span class="ait-level" style="background:#e8823a" data-tip="Papers in the last 30 days / 90 days">38 / 94 papers</span></div>
-  <div class="ait-actor-meta">25 high-relevance in 30 days · no real-world sighting recorded yet</div>
-  <div class="ait-kv"><b>Top paper:</b> <a href="https://arxiv.org/abs/2612.14289" target="_blank">Agentic AI Systems as Digital Insiders: The MA-STITM Framework for Multi-Agent Insider Threat Detection and Control</a><div class="ait-dim">MA-STITM maps CERT insider threat categories to multi-agent AI equivalents, proposes agentic NIST controls, and evaluates an Intent Capsule authorization check that blocks indirect prompt injection-driven exfiltration in a five-agent simulation.</div></div>
+    <span class="ait-level" style="background:#e8823a" data-tip="Papers in the last 30 days / 90 days">39 / 95 papers</span></div>
+  <div class="ait-actor-meta">26 high-relevance in 30 days · no real-world sighting recorded yet</div>
+  <div class="ait-kv"><b>Top paper:</b> <a href="https://arxiv.org/abs/2612.16134" target="_blank">SnapClaw: Enforcing Stepwise Least Privilege via Permission-Flow Control for Tool-Using LLM Agents</a><div class="ait-dim">SnapClaw enforces stepwise least-privilege for tool-using LLM agents via permission-flow control and sandbox isolation, preventing cross-step privilege chaining from indirect prompt injection.</div></div>
 </div>
 <div class="ait-actor rr-watch">
   <div class="ait-actor-top"><div class="ait-actor-name">Training-data leakage &amp; membership inference</div>
-    <span class="ait-level" style="background:#e8823a" data-tip="Papers in the last 30 days / 90 days">11 / 22 papers</span></div>
+    <span class="ait-level" style="background:#e8823a" data-tip="Papers in the last 30 days / 90 days">10 / 22 papers</span></div>
   <div class="ait-actor-meta">6 high-relevance in 30 days · no real-world sighting recorded yet</div>
   <div class="ait-kv"><b>Top paper:</b> <a href="https://arxiv.org/abs/2612.02536" target="_blank">Assessing Data Leakage Risk in Fine-Tuned LLMs via Membership Inference Attacks</a><div class="ait-dim">Establishes formal upper bounds (sequence and token level) on data leakage measurable by membership inference attacks against fine-tuned autoregressive LLMs, revealing how fine-tuning method choice shapes privacy risk.</div></div>
 </div>
 <div class="ait-actor rr-watch">
   <div class="ait-actor-top"><div class="ait-actor-name">RAG &amp; retrieval poisoning</div>
-    <span class="ait-level" style="background:#e8823a" data-tip="Papers in the last 30 days / 90 days">5 / 12 papers</span></div>
-  <div class="ait-actor-meta">5 high-relevance in 30 days · no real-world sighting recorded yet</div>
+    <span class="ait-level" style="background:#e8823a" data-tip="Papers in the last 30 days / 90 days">5 / 13 papers</span></div>
+  <div class="ait-actor-meta">4 high-relevance in 30 days · no real-world sighting recorded yet</div>
   <div class="ait-kv"><b>Top paper:</b> <a href="https://arxiv.org/abs/2612.15364" target="_blank">DP-RAG: Dual-Database Document Supply-Chain Poisoning in Retrieval-Augmented Generation</a><div class="ait-dim">DP-RAG introduces a reproducible black-box RAG supply-chain poisoning framework combining keyword stuffing, resource exhaustion, and Unicode manipulation, achieving 91.5% attack success rate on a real corpus.</div></div>
 </div>
 <div class="ait-actor rr-watch">
   <div class="ait-actor-top"><div class="ait-actor-name">Training-data poisoning &amp; backdoors</div>
-    <span class="ait-level" style="background:#e8823a" data-tip="Papers in the last 30 days / 90 days">25 / 51 papers</span></div>
-  <div class="ait-actor-meta">2 high-relevance in 30 days · no real-world sighting recorded yet</div>
+    <span class="ait-level" style="background:#e8823a" data-tip="Papers in the last 30 days / 90 days">24 / 54 papers</span></div>
+  <div class="ait-actor-meta">1 high-relevance in 30 days · no real-world sighting recorded yet</div>
   <div class="ait-kv"><b>Top paper:</b> <a href="https://arxiv.org/abs/2612.10049" target="_blank">Self-Activating LLM Backdoors</a><div class="ait-dim">Self-activating backdoors train LLMs to watermark their own outputs and use accumulating watermark strength as a trigger, enabling near-100% attack success in coding agents without adversary interaction at deployment.</div></div>
 </div>
 <div class="ait-actor rr-watch">
   <div class="ait-actor-top"><div class="ait-actor-name">Adversarial evasion of ML models</div>
-    <span class="ait-level" style="background:#e8823a" data-tip="Papers in the last 30 days / 90 days">10 / 24 papers</span></div>
+    <span class="ait-level" style="background:#e8823a" data-tip="Papers in the last 30 days / 90 days">12 / 26 papers</span></div>
   <div class="ait-actor-meta">1 high-relevance in 30 days · no real-world sighting recorded yet</div>
   <div class="ait-kv"><b>Top paper:</b> <a href="https://arxiv.org/abs/2611.33470" target="_blank">Dynamic Reasoning in Next-Gen Detection and Response: An Empirical Study of LLM Triage, Reinforcement Tuning, and Adversarial Evasion</a><div class="ait-dim">Empirical study showing LLM-based alert triage agents eliminate 90% of false positives but silently suppress 31–44% of true attacks, and that GRPO reinforcement fine-tuning causes severe reward hacking that misses novel attack classes.</div></div>
 </div>
@@ -40552,10 +40803,52 @@
 </div></div></div></div>
 <div class="rt-section"><div class="rt-section-header open" onclick="rtToggle(this)">
   <span class="rt-section-title">Paper → in the wild</span></div>
-  <div class="rt-section-body" style="display:block"><div class="ait-intro">How long research led real-world use for each technique family.</div><div class="ait-hm-wrap"><table class="ait-sensor rr-table"><thead><tr><th>Technique family</th><th>First paper</th><th>First seen in the wild</th><th>Research lead</th><th>Papers (30d)</th></tr></thead><tbody><tr><td>AI-generated &amp; LLM-powered malware</td><td><a href="https://arxiv.org/abs/1803.04967" target="_blank" data-tip="Recurrent Neural Network Attention Mechanisms for Interpretable System Log Anomaly Detection">2018-03-13</a></td><td><a href="https://www.darkreading.com/cyberattacks-data-breaches/jadepuffer-first-complete-llm-driven-ransomware-attack" target="_blank" data-tip="JadePuffer LLM-Driven Ransomware &amp; Azure Tenant Destruction">2026-07-07</a> <span class="ait-dim">case file</span></td><td class="rr-lead"><div class="rr-bar" data-tip="Research came first by at most 3038 days"><span style="width:100%"></span></div><span>≤ 8y 4m</span></td><td class="rr-num">1</td></tr><tr><td>AI phishing, deepfakes &amp; social engineering</td><td><a href="https://arxiv.org/abs/2106.05256" target="_blank" data-tip="URLTran: Improving Phishing URL Detection Using Transformers">2021-06-09</a></td><td><a href="https://www.finextra.com/newsarticle/48254/asic-warns-of-surge-in-deepfake-scams" target="_blank" data-tip="Deepfake investment scam surge">2026-08-31</a> <span class="ait-dim">digest</span></td><td class="rr-lead"><div class="rr-bar" data-tip="Research came first by at most 1909 days"><span style="width:63%"></span></div><span>≤ 5y 3m</span></td><td class="rr-num">5</td></tr><tr><td>AI-assisted vulnerability discovery &amp; exploit generation</td><td><a href="https://arxiv.org/abs/2110.08395" target="_blank" data-tip="DS-TOD: Efficient Domain Specialization for Task Oriented Dialog">2021-10-15</a></td><td><a href="https://www.bleepingcomputer.com/news/security/google-hackers-used-ai-to-develop-zero-day-exploit-for-web-admin-tool/" target="_blank" data-tip="AI-Generated Zero-Day Exploit for Web Admin Tool">2026-05-12</a> <span class="ait-dim">case file</span></td><td class="rr-lead"><div class="rr-bar" data-tip="Research came first by at most 1670 days"><span style="width:55%"></span></div><span>≤ 4y 7m</span></td><td class="rr-num">14</td></tr><tr><td>Jailbreaks (incl. multi-turn / crescendo)</td><td><a href="https://arxiv.org/abs/2304.11082" target="_blank" data-tip="Fundamental Limitations of Alignment in Large Language Models">2023-04-19</a></td><td><a href="https://www.anthropic.com/news/AI-enabled-cyber-threats-mitre-attack" target="_blank" data-tip="Chinese state-sponsored AI-orchestrated cyber espionage via Claude Code">2026-10-09</a> <span class="ait-dim">case file</span></td><td class="rr-lead"><div class="rr-bar" data-tip="Research came first by at most 1269 days"><span style="width:42%"></span></div><span>≤ 3y 6m</span></td><td class="rr-num">29</td></tr><tr><td>Agent &amp; tool hijacking (MCP, tool poisoning)</td><td><a href="https://arxiv.org/abs/2306.02781" target="_blank" data-tip="An Automated Survey of Generative Artificial Intelligence: Large Language Models, Architectures, Protocols, and Applications">2023-06-05</a></td><td><a href="https://www.anthropic.com/news/AI-enabled-cyber-threats-mitre-attack" target="_blank" data-tip="Chinese state-sponsored AI-orchestrated cyber espionage via Claude Code">2026-10-09</a> <span class="ait-dim">case file</span></td><td class="rr-lead"><div class="rr-bar" data-tip="Research came first by at most 1222 days"><span style="width:40%"></span></div><span>≤ 3y 4m</span></td><td class="rr-num">23</td></tr><tr><td>Autonomous offensive agents (hacking, exploitation)</td><td><a href="https://arxiv.org/abs/2310.11409" target="_blank" data-tip="LLMs as Hackers: Autonomous Linux Privilege Escalation Attacks">2023-10-17</a></td><td><a href="https://www.darkreading.com/cyberattacks-data-breaches/jadepuffer-first-complete-llm-driven-ransomware-attack" target="_blank" data-tip="JadePuffer LLM-Driven Ransomware &amp; Azure Tenant Destruction">2026-07-07</a> <span class="ait-dim">case file</span></td><td class="rr-lead"><div class="rr-bar" data-tip="Research came first by at most 994 days"><span style="width:33%"></span></div><span>≤ 2y 9m</span></td><td class="rr-num">9</td></tr><tr><td>Prompt injection (direct &amp; indirect)</td><td><a href="https://arxiv.org/abs/1709.10475" target="_blank" data-tip="Hydrogen-rich supernovae beyond the neutrino-driven core-collapse paradigm">2017-09-29</a></td><td><span class="day-pill pill-yellow">Not yet seen</span></td><td class="rr-lead"><span></span></td><td class="rr-num">38</td></tr><tr><td>RAG &amp; retrieval poisoning</td><td><a href="https://arxiv.org/abs/2402.08416" target="_blank" data-tip="Pandora: Jailbreak GPTs by Retrieval Augmented Generation Poisoning">2024-02-13</a></td><td><span class="day-pill pill-yellow">Not yet seen</span></td><td class="rr-lead"><span></span></td><td class="rr-num">5</td></tr><tr><td>Training-data poisoning &amp; backdoors</td><td><a href="https://arxiv.org/abs/2001.04935" target="_blank" data-tip="Humpty Dumpty: Controlling Word Meanings via Corpus Poisoning">2020-01-14</a></td><td><span class="day-pill pill-yellow">Not yet seen</span></td><td class="rr-lead"><span></span></td><td class="rr-num">25</td></tr><tr><td>Model extraction &amp; distillation abuse</td><td><a href="https://arxiv.org/abs/1801.06271" target="_blank" data-tip="Mining Android App Usages for Generating Actionable GUI-based Execution Scenarios">2018-01-19</a></td><td><span class="day-pill pill-yellow">Not yet seen</span></td><td class="rr-lead"><span></span></td><td class="rr-num">1</td></tr><tr><td>Training-data leakage &amp; membership inference</td><td><a href="https://arxiv.org/abs/2104.08305" target="_blank" data-tip="Membership Inference Attack Susceptibility of Clinical Language Models">2021-04-16</a></td><td><span class="day-pill pill-yellow">Not yet seen</span></td><td class="rr-lead"><span></span></td><td class="rr-num">11</td></tr><tr><td>AI supply chain (malicious models &amp; packages)</td><td><a href="https://arxiv.org/abs/1806.05768" target="_blank" data-tip="Hardware Trojan Attacks on Neural Networks">2018-06-14</a></td><td><span class="day-pill pill-yellow">Not yet seen</span></td><td class="rr-lead"><span></span></td><td class="rr-num">2</td></tr><tr><td>Adversarial evasion of ML models</td><td><a href="https://arxiv.org/abs/1906.02896" target="_blank" data-tip="Adversarial Explanations for Understanding Image Classification Decisions and Improved Neural Network Robustness">2019-06-07</a></td><td><span class="day-pill pill-yellow">Not yet seen</span></td><td class="rr-lead"><span></span></td><td class="rr-num">10</td></tr></tbody></table></div><div class="ait-note">First paper = earliest arXiv paper matching the family's keywords (click to check it). First seen in the wild = earliest real-world case file or digest item Vigil has recorded — Vigil has monitored since 2026-05-04, so the true real-world date may be earlier and the research lead is at most the value shown.</div></div></div>
+  <div class="rt-section-body" style="display:block"><div class="ait-intro">How long research led real-world use for each technique family.</div><div class="ait-hm-wrap"><table class="ait-sensor rr-table"><thead><tr><th>Technique family</th><th>First paper</th><th>First seen in the wild</th><th>Research lead</th><th>Papers (30d)</th></tr></thead><tbody><tr><td>AI-generated &amp; LLM-powered malware</td><td><a href="https://arxiv.org/abs/1803.04967" target="_blank" data-tip="Recurrent Neural Network Attention Mechanisms for Interpretable System Log Anomaly Detection">2018-03-13</a></td><td><a href="https://www.darkreading.com/cyberattacks-data-breaches/jadepuffer-first-complete-llm-driven-ransomware-attack" target="_blank" data-tip="JadePuffer LLM-Driven Ransomware &amp; Azure Tenant Destruction">2026-07-07</a> <span class="ait-dim">case file</span></td><td class="rr-lead"><div class="rr-bar" data-tip="Research came first by at most 3038 days"><span style="width:100%"></span></div><span>≤ 8y 4m</span></td><td class="rr-num">1</td></tr><tr><td>AI phishing, deepfakes &amp; social engineering</td><td><a href="https://arxiv.org/abs/2106.05256" target="_blank" data-tip="URLTran: Improving Phishing URL Detection Using Transformers">2021-06-09</a></td><td><a href="https://www.finextra.com/newsarticle/48254/asic-warns-of-surge-in-deepfake-scams" target="_blank" data-tip="Deepfake investment scam surge">2026-08-31</a> <span class="ait-dim">digest</span></td><td class="rr-lead"><div class="rr-bar" data-tip="Research came first by at most 1909 days"><span style="width:63%"></span></div><span>≤ 5y 3m</span></td><td class="rr-num">5</td></tr><tr><td>AI-assisted vulnerability discovery &amp; exploit generation</td><td><a href="https://arxiv.org/abs/2110.08395" target="_blank" data-tip="DS-TOD: Efficient Domain Specialization for Task Oriented Dialog">2021-10-15</a></td><td><a href="https://www.bleepingcomputer.com/news/security/google-hackers-used-ai-to-develop-zero-day-exploit-for-web-admin-tool/" target="_blank" data-tip="AI-Generated Zero-Day Exploit for Web Admin Tool">2026-05-12</a> <span class="ait-dim">case file</span></td><td class="rr-lead"><div class="rr-bar" data-tip="Research came first by at most 1670 days"><span style="width:55%"></span></div><span>≤ 4y 7m</span></td><td class="rr-num">14</td></tr><tr><td>Jailbreaks (incl. multi-turn / crescendo)</td><td><a href="https://arxiv.org/abs/2304.11082" target="_blank" data-tip="Fundamental Limitations of Alignment in Large Language Models">2023-04-19</a></td><td><a href="https://www.anthropic.com/news/AI-enabled-cyber-threats-mitre-attack" target="_blank" data-tip="Chinese state-sponsored AI-orchestrated cyber espionage via Claude Code">2026-10-09</a> <span class="ait-dim">case file</span></td><td class="rr-lead"><div class="rr-bar" data-tip="Research came first by at most 1269 days"><span style="width:42%"></span></div><span>≤ 3y 6m</span></td><td class="rr-num">27</td></tr><tr><td>Agent &amp; tool hijacking (MCP, tool poisoning)</td><td><a href="https://arxiv.org/abs/2306.02781" target="_blank" data-tip="An Automated Survey of Generative Artificial Intelligence: Large Language Models, Architectures, Protocols, and Applications">2023-06-05</a></td><td><a href="https://www.anthropic.com/news/AI-enabled-cyber-threats-mitre-attack" target="_blank" data-tip="Chinese state-sponsored AI-orchestrated cyber espionage via Claude Code">2026-10-09</a> <span class="ait-dim">case file</span></td><td class="rr-lead"><div class="rr-bar" data-tip="Research came first by at most 1222 days"><span style="width:40%"></span></div><span>≤ 3y 4m</span></td><td class="rr-num">23</td></tr><tr><td>Autonomous offensive agents (hacking, exploitation)</td><td><a href="https://arxiv.org/abs/2310.11409" target="_blank" data-tip="LLMs as Hackers: Autonomous Linux Privilege Escalation Attacks">2023-10-17</a></td><td><a href="https://www.darkreading.com/cyberattacks-data-breaches/jadepuffer-first-complete-llm-driven-ransomware-attack" target="_blank" data-tip="JadePuffer LLM-Driven Ransomware &amp; Azure Tenant Destruction">2026-07-07</a> <span class="ait-dim">case file</span></td><td class="rr-lead"><div class="rr-bar" data-tip="Research came first by at most 994 days"><span style="width:33%"></span></div><span>≤ 2y 9m</span></td><td class="rr-num">7</td></tr><tr><td>Prompt injection (direct &amp; indirect)</td><td><a href="https://arxiv.org/abs/1709.10475" target="_blank" data-tip="Hydrogen-rich supernovae beyond the neutrino-driven core-collapse paradigm">2017-09-29</a></td><td><span class="day-pill pill-yellow">Not yet seen</span></td><td class="rr-lead"><span></span></td><td class="rr-num">39</td></tr><tr><td>RAG &amp; retrieval poisoning</td><td><a href="https://arxiv.org/abs/2402.08416" target="_blank" data-tip="Pandora: Jailbreak GPTs by Retrieval Augmented Generation Poisoning">2024-02-13</a></td><td><span class="day-pill pill-yellow">Not yet seen</span></td><td class="rr-lead"><span></span></td><td class="rr-num">5</td></tr><tr><td>Training-data poisoning &amp; backdoors</td><td><a href="https://arxiv.org/abs/2001.04935" target="_blank" data-tip="Humpty Dumpty: Controlling Word Meanings via Corpus Poisoning">2020-01-14</a></td><td><span class="day-pill pill-yellow">Not yet seen</span></td><td class="rr-lead"><span></span></td><td class="rr-num">24</td></tr><tr><td>Model extraction &amp; distillation abuse</td><td><a href="https://arxiv.org/abs/1801.06271" target="_blank" data-tip="Mining Android App Usages for Generating Actionable GUI-based Execution Scenarios">2018-01-19</a></td><td><span class="day-pill pill-yellow">Not yet seen</span></td><td class="rr-lead"><span></span></td><td class="rr-num">1</td></tr><tr><td>Training-data leakage &amp; membership inference</td><td><a href="https://arxiv.org/abs/2104.08305" target="_blank" data-tip="Membership Inference Attack Susceptibility of Clinical Language Models">2021-04-16</a></td><td><span class="day-pill pill-yellow">Not yet seen</span></td><td class="rr-lead"><span></span></td><td class="rr-num">10</td></tr><tr><td>AI supply chain (malicious models &amp; packages)</td><td><a href="https://arxiv.org/abs/1806.05768" target="_blank" data-tip="Hardware Trojan Attacks on Neural Networks">2018-06-14</a></td><td><span class="day-pill pill-yellow">Not yet seen</span></td><td class="rr-lead"><span></span></td><td class="rr-num">2</td></tr><tr><td>Adversarial evasion of ML models</td><td><a href="https://arxiv.org/abs/1906.02896" target="_blank" data-tip="Adversarial Explanations for Understanding Image Classification Decisions and Improved Neural Network Robustness">2019-06-07</a></td><td><span class="day-pill pill-yellow">Not yet seen</span></td><td class="rr-lead"><span></span></td><td class="rr-num">12</td></tr></tbody></table></div><div class="ait-note">First paper = earliest arXiv paper matching the family's keywords (click to check it). First seen in the wild = earliest real-world case file or digest item Vigil has recorded — Vigil has monitored since 2026-05-04, so the true real-world date may be earlier and the research lead is at most the value shown.</div></div></div>
 <div class="rt-section"><div class="rt-section-header open" onclick="rtToggle(this)">
   <span class="rt-section-title">Latest papers</span></div>
   <div class="rt-section-body" style="display:block"><div class="ait-intro">New AI-security papers from arXiv (last 45 days). The most relevant are classified daily by Claude; the rest are keyword-tagged. Click a chip to filter.</div><div class="rr-filters"><span class="ait-dim">Family:</span> <button class="rr-chip active" data-ffam="">All</button><button class="rr-chip" data-ffam="social-engineering">AI phishing, deepfakes &amp; social engineering</button><button class="rr-chip" data-ffam="ai-supply-chain">AI supply chain (malicious models &amp; packages)</button><button class="rr-chip" data-ffam="ai-exploit-dev">AI-assisted vulnerability discovery &amp; exploit generation</button><button class="rr-chip" data-ffam="ai-malware">AI-generated &amp; LLM-powered malware</button><button class="rr-chip" data-ffam="adversarial-evasion">Adversarial evasion of ML models</button><button class="rr-chip" data-ffam="agent-tool-hijack">Agent &amp; tool hijacking (MCP, tool poisoning)</button><button class="rr-chip" data-ffam="autonomous-offence">Autonomous offensive agents (hacking, exploitation)</button><button class="rr-chip" data-ffam="jailbreak">Jailbreaks (incl. multi-turn / crescendo)</button><button class="rr-chip" data-ffam="model-extraction">Model extraction &amp; distillation abuse</button><button class="rr-chip" data-ffam="prompt-injection">Prompt injection (direct &amp; indirect)</button><button class="rr-chip" data-ffam="rag-poisoning">RAG &amp; retrieval poisoning</button><button class="rr-chip" data-ffam="privacy-leakage">Training-data leakage &amp; membership inference</button><button class="rr-chip" data-ffam="data-poisoning-backdoor">Training-data poisoning &amp; backdoors</button></div><div class="rr-filters"><span class="ait-dim">Direction:</span> <button class="rr-chip active" data-fdir="">All</button><button class="rr-chip" data-fdir="attack_on_ai">Attack on AI</button><button class="rr-chip" data-fdir="ai_as_attacker">AI as attacker</button><button class="rr-chip" data-fdir="defence">Defence</button><button class="rr-chip" data-fdir="benchmark">Benchmark</button></div><div id="rr-papers">
+<div class="rr-paper" data-fam="agent-tool-hijack" data-dir="benchmark">
+  <div class="rr-paper-top"><a href="https://arxiv.org/abs/2612.16868" target="_blank" class="rr-title">Characterizing Malicious MCP Server Packages: Observable Signals and Security Scanner</a></div>
+  <div class="rr-meta"><span class="day-pill pill-purple">Agent &amp; tool hijacking (MCP, tool poisoning)</span><span class="rr-dir rr-dir-bench">Benchmark</span><span class="rr-rel rr-rel-3" data-tip="Banks deploying LLM agents via MCP need to vet third-party MCP packages; this benchmarks scanner gaps directly relevant to that supply-chain risk.">●●● High</span>
+    <span class="ait-dim">2026-12-10 · cs.CR · Kim Anh-Do Thi, Amber Bennoui, Thanh M. Truong-Le et al.</span></div>
+  <div class="day-sec-text">Empirical characterisation of 264 benign vs malicious MCP server packages with 86 observable features, plus evaluation of three existing MCP security scanners.</div><div class="ait-dim">Why it matters: Banks deploying LLM agents via MCP need to vet third-party MCP packages; this benchmarks scanner gaps directly relevant to that supply-chain risk.</div><div class="ait-chips"><a class="ta-tool-chip" target="_blank" href="https://atlas.mitre.org/techniques/AML.T0051">AML.T0051</a></div>
+</div>
+<div class="rr-paper" data-fam="prompt-injection" data-dir="defence">
+  <div class="rr-paper-top"><a href="https://arxiv.org/abs/2612.16134" target="_blank" class="rr-title">SnapClaw: Enforcing Stepwise Least Privilege via Permission-Flow Control for Tool-Using LLM Agents</a></div>
+  <div class="rr-meta"><span class="day-pill pill-purple">Prompt injection (direct &amp; indirect)</span><span class="rr-dir rr-dir-def">Defence</span><span class="rr-rel rr-rel-3" data-tip="Directly addresses the attack surface of LLM agents with broad tool permissions deployed in bank automation workflows.">●●● High</span>
+    <span class="ait-dim">2026-12-10 · cs.CR · Yifei Wang, Kaiyao Hou, Junqin Huang et al.</span></div>
+  <div class="day-sec-text">SnapClaw enforces stepwise least-privilege for tool-using LLM agents via permission-flow control and sandbox isolation, preventing cross-step privilege chaining from indirect prompt injection.</div><div class="ait-dim">Why it matters: Directly addresses the attack surface of LLM agents with broad tool permissions deployed in bank automation workflows.</div><div class="ait-chips"><a class="ta-tool-chip" target="_blank" href="https://atlas.mitre.org/techniques/AML.T0051">AML.T0051</a><a class="ta-tool-chip" target="_blank" href="https://atlas.mitre.org/techniques/AML.T0054">AML.T0054</a></div>
+</div>
+<div class="rr-paper" data-fam="adversarial-evasion" data-dir="benchmark">
+  <div class="rr-paper-top"><a href="https://arxiv.org/abs/2612.16552" target="_blank" class="rr-title">When Detection Windows Matter: Adversarial Robustness Against Network Intrusions</a></div>
+  <div class="rr-meta"><span class="day-pill pill-purple">Adversarial evasion of ML models</span><span class="rr-dir rr-dir-bench">Benchmark</span><span class="rr-rel rr-rel-2" data-tip="Relevant to bank SOC teams using ML-based NIDS, showing shorter windows improve adversarial resilience.">●●○ Medium</span>
+    <span class="ait-dim">2026-12-10 · cs.CR · Michael Kevin Ntako Koungni, Domenico Siracusa, Roberto Doriguzzi-Corin</span></div>
+  <div class="day-sec-text">Analysis of how detection-window length affects adversarial robustness of ML-based network intrusion detection systems under realistic packet-level perturbations.</div><div class="ait-dim">Why it matters: Relevant to bank SOC teams using ML-based NIDS, showing shorter windows improve adversarial resilience.</div><div class="ait-chips"><a class="ta-tool-chip" target="_blank" href="https://atlas.mitre.org/techniques/AML.T0015">AML.T0015</a></div>
+</div>
+<div class="rr-paper" data-fam="rag-poisoning" data-dir="attack_on_ai">
+  <div class="rr-paper-top"><a href="https://arxiv.org/abs/2612.16247" target="_blank" class="rr-title">BadRoute: Content-Agnostic Backdoor Attacks on Vision-Language Retrieval-Augmented Generation</a></div>
+  <div class="rr-meta"><span class="day-pill pill-purple">RAG &amp; retrieval poisoning</span><span class="rr-dir rr-dir-on">Attack on AI</span><span class="rr-rel rr-rel-2" data-tip="Banks using multimodal RAG pipelines for document processing face this retrieval-poisoning risk, though current bank deployments are mostly text-only.">●●○ Medium</span>
+    <span class="ait-dim">2026-12-10 · cs.CR · Abdullah Arafat Miah, Navid Khoshavi, Yu Bi</span></div>
+  <div class="day-sec-text">BadRoute introduces the first backdoor attack on vision-language RAG systems using paired visual triggers to steer retrieval toward poisoned documents, with multi-target capability.</div><div class="ait-dim">Why it matters: Banks using multimodal RAG pipelines for document processing face this retrieval-poisoning risk, though current bank deployments are mostly text-only.</div><div class="ait-chips"><a class="ta-tool-chip" target="_blank" href="https://atlas.mitre.org/techniques/AML.T0043">AML.T0043</a><a class="ta-tool-chip" target="_blank" href="https://atlas.mitre.org/techniques/AML.T0051">AML.T0051</a></div>
+</div>
+<div class="rr-paper" data-fam="data-poisoning-backdoor" data-dir="attack_on_ai">
+  <div class="rr-paper-top"><a href="https://arxiv.org/abs/2612.15974" target="_blank" class="rr-title">When Logits Lie: Attacking and Defending Federated LLM Distillation</a></div>
+  <div class="rr-meta"><span class="day-pill pill-purple">Training-data poisoning &amp; backdoors</span><span class="rr-dir rr-dir-on">Attack on AI</span><span class="rr-rel rr-rel-2" data-tip="Relevant if the bank participates in federated learning consortia for shared fraud models; logit poisoning is a subtle and hard-to-detect threat.">●●○ Medium</span>
+    <span class="ait-dim">2026-12-10 · cs.CR · Sahar Ghoflsaz Ghinani, Elaheh Sadredini</span></div>
+  <div class="day-sec-text">TrustDistill-Attack poisons logits in federated LLM distillation to steer token predictions while evading outlier-based defences; TrustDistill-Guard counters it with statistical + semantic screening.</div><div class="ait-dim">Why it matters: Relevant if the bank participates in federated learning consortia for shared fraud models; logit poisoning is a subtle and hard-to-detect threat.</div><div class="ait-chips"><a class="ta-tool-chip" target="_blank" href="https://atlas.mitre.org/techniques/AML.T0020">AML.T0020</a><a class="ta-tool-chip" target="_blank" href="https://atlas.mitre.org/techniques/AML.T0048">AML.T0048</a></div>
+</div>
+<div class="rr-paper" data-fam="adversarial-evasion" data-dir="benchmark">
+  <div class="rr-paper-top"><a href="https://arxiv.org/abs/2612.15995" target="_blank" class="rr-title">On the Robustness of Small Language Models for Smishing Detection Against Adversarial Text Perturbations</a></div>
+  <div class="rr-meta"><span class="day-pill pill-purple">Adversarial evasion of ML models</span><span class="rr-dir rr-dir-bench">Benchmark</span><span class="rr-rel rr-rel-2" data-tip="Banks using on-device or lightweight LLMs for smishing/fraud-SMS detection need awareness of these evasion failure modes.">●●○ Medium</span>
+    <span class="ait-dim">2026-12-10 · cs.CR · Seyed Mohammad Sanjari, Mir Mehedi A. Pritom, Maanak Gupta</span></div>
+  <div class="day-sec-text">Black-box adversarial text perturbation study on six small LLMs for SMS phishing detection, revealing attack-specific failure modes including sentence-level paraphrasing as highest evasion vector.</div><div class="ait-dim">Why it matters: Banks using on-device or lightweight LLMs for smishing/fraud-SMS detection need awareness of these evasion failure modes.</div><div class="ait-chips"><a class="ta-tool-chip" target="_blank" href="https://atlas.mitre.org/techniques/AML.T0015">AML.T0015</a></div>
+</div>
+<div class="rr-paper" data-fam="social-engineering" data-dir="">
+  <div class="rr-paper-top"><a href="https://arxiv.org/abs/2612.16558" target="_blank" class="rr-title">Efficient Phishing Website Detection with Typed Decision Models</a></div>
+  <div class="rr-meta"><span class="day-pill pill-purple">AI phishing, deepfakes &amp; social engineering</span>
+    <span class="ait-dim">2026-12-10 · cs.CR · Georg Goldenits, Sebastian Raubitzek, Ahmad Mohsin et al.</span></div>
+  <div class="ait-dim">Large language models can detect phishing websites accurately, but they are too slow and costly for security applications that must check every page. To address this limitation, we propose a two-stage method built on typed decision models, which return probabi…</div><div class="ait-dim"><i>Keyword-tagged only (outside the daily top 25 sent to Claude)</i></div><div class="ait-chips"></div>
+</div>
 <div class="rr-paper" data-fam="rag-poisoning" data-dir="attack_on_ai">
   <div class="rr-paper-top"><a href="https://arxiv.org/abs/2612.15364" target="_blank" class="rr-title">DP-RAG: Dual-Database Document Supply-Chain Poisoning in Retrieval-Augmented Generation</a></div>
   <div class="rr-meta"><span class="day-pill pill-purple">RAG &amp; retrieval poisoning</span><span class="rr-dir rr-dir-on">Attack on AI</span><span class="rr-rel rr-rel-3" data-tip="RAG systems are widely deployed in banking AI; a 91.5% ASR black-box attack on document supply chains poses direct risk to knowledge-grounded LLM deployments.">●●● High</span>
@@ -40591,6 +40884,18 @@
   <div class="rr-meta"><span class="day-pill pill-purple">Prompt injection (direct &amp; indirect)</span><span class="rr-dir rr-dir-bench">Benchmark</span><span class="rr-rel rr-rel-2" data-tip="Argument generalises to regulated-data AI agents in banking (PII/financial data); highlights gaps in current agent security evaluation practices.">●●○ Medium</span>
     <span class="ait-dim">2026-12-09 · cs.CR · Harini Dandu, Varun Vankineni</span></div>
   <div class="day-sec-text">Position paper arguing static benchmarks are structurally insufficient for evaluating PHI-handling medical AI agents and advocating for dynamic adversarial evaluation including indirect prompt injection and multi-turn elicitation.</div><div class="ait-dim">Why it matters: Argument generalises to regulated-data AI agents in banking (PII/financial data); highlights gaps in current agent security evaluation practices.</div><div class="ait-chips"><a class="ta-tool-chip" target="_blank" href="https://atlas.mitre.org/techniques/AML.T0051">AML.T0051</a></div>
+</div>
+<div class="rr-paper" data-fam="data-poisoning-backdoor" data-dir="benchmark">
+  <div class="rr-paper-top"><a href="https://arxiv.org/abs/2612.15615" target="_blank" class="rr-title">Revisiting Backdoor Evaluation: A Joint Framework for Assessing the Stealthiness and Cross-Domain Transferability of Backdoor Attacks</a></div>
+  <div class="rr-meta"><span class="day-pill pill-purple">Training-data poisoning &amp; backdoors</span><span class="rr-dir rr-dir-bench">Benchmark</span><span class="rr-rel rr-rel-2" data-tip="Relevant for assessing backdoor risk in third-party models used by the bank, but no new attack vector introduced.">●●○ Medium</span>
+    <span class="ait-dim">2026-12-09 · cs.CR · Le Yang, Dongru Wu, Huajie Chen et al.</span></div>
+  <div class="day-sec-text">Unified three-stage evaluation framework (JSTS score) jointly assessing backdoor stealthiness and cross-domain transferability across eight attacks and three architectures.</div><div class="ait-dim">Why it matters: Relevant for assessing backdoor risk in third-party models used by the bank, but no new attack vector introduced.</div><div class="ait-chips"><a class="ta-tool-chip" target="_blank" href="https://atlas.mitre.org/techniques/AML.T0020">AML.T0020</a></div>
+</div>
+<div class="rr-paper" data-fam="data-poisoning-backdoor" data-dir="attack_on_ai">
+  <div class="rr-paper-top"><a href="https://arxiv.org/abs/2612.15812" target="_blank" class="rr-title">Forget Me, Forget Them: Hijacking Unlearning in Multimodal LLMs with Adversarial Images</a></div>
+  <div class="rr-meta"><span class="day-pill pill-purple">Training-data poisoning &amp; backdoors</span><span class="rr-dir rr-dir-on">Attack on AI</span><span class="rr-rel rr-rel-2" data-tip="Banks offering AI services with GDPR-driven unlearning features could have unlearning requests weaponised to silently degrade model capabilities.">●●○ Medium</span>
+    <span class="ait-dim">2026-12-09 · cs.CR · Yuefeng Peng, Akshay Mehra, Amir Houmansadr et al.</span></div>
+  <div class="day-sec-text">Adversarial images injected into machine unlearning requests can hijack the process to silently erase attacker-chosen knowledge while passing provider verification checks.</div><div class="ait-dim">Why it matters: Banks offering AI services with GDPR-driven unlearning features could have unlearning requests weaponised to silently degrade model capabilities.</div><div class="ait-chips"><a class="ta-tool-chip" target="_blank" href="https://atlas.mitre.org/techniques/AML.T0020">AML.T0020</a><a class="ta-tool-chip" target="_blank" href="https://atlas.mitre.org/techniques/AML.T0031">AML.T0031</a></div>
 </div>
 <div class="rr-paper" data-fam="ai-exploit-dev" data-dir="ai_as_attacker">
   <div class="rr-paper-top"><a href="https://arxiv.org/abs/2612.14384" target="_blank" class="rr-title">When Firmware Analysis Gets Taint Wrong: LLM-Guided Taint Analysis of IoT Source Code</a></div>
@@ -41401,60 +41706,6 @@
   <div class="rr-meta"><span class="day-pill pill-purple">Jailbreaks (incl. multi-turn / crescendo)</span><span class="rr-dir rr-dir-on">Attack on AI</span><span class="rr-rel rr-rel-2" data-tip="Banks deploying quantised LLMs on-device or at the edge may inadvertently weaken or strengthen safety alignment compared to the evaluated full-precision model, creating compliance gaps.">●●○ Medium</span>
     <span class="ait-dim">2026-11-17 · cs.CR · Ege Kaya</span></div>
   <div class="day-sec-text">Pre-registered study shows 4-bit quantisation can shift jailbreak compliance rates by up to 10 points depending on specific rounding errors, meaning quantised model builds require independent safety re-evaluation.</div><div class="ait-dim">Why it matters: Banks deploying quantised LLMs on-device or at the edge may inadvertently weaken or strengthen safety alignment compared to the evaluated full-precision model, creating compliance gaps.</div><div class="ait-chips"><a class="ta-tool-chip" target="_blank" href="https://atlas.mitre.org/techniques/AML.T0054">AML.T0054</a></div>
-</div>
-<div class="rr-paper" data-fam="prompt-injection" data-dir="attack_on_ai">
-  <div class="rr-paper-top"><a href="https://arxiv.org/abs/2611.22761" target="_blank" class="rr-title">Network-Exposed Configuration Attacks on LLM-Controlled Social Robots</a></div>
-  <div class="rr-meta"><span class="day-pill pill-purple">Prompt injection (direct &amp; indirect)</span><span class="rr-dir rr-dir-on">Attack on AI</span><span class="rr-rel rr-rel-1" data-tip="Primarily relevant to robotics; limited direct applicability to bank LLM deployments unless physical AI assistants are deployed in branches.">●○○ Low</span>
-    <span class="ait-dim">2026-11-17 · cs.CR · Stanley Akingbola, Ugbede Ibrahim, Yan Lin Aung et al.</span></div>
-  <div class="day-sec-text">Unauthenticated network-exposed configuration endpoints on LLM-controlled robots allow silent system-prompt replacement, bypassing conversational prompt-injection defences entirely.</div><div class="ait-dim">Why it matters: Primarily relevant to robotics; limited direct applicability to bank LLM deployments unless physical AI assistants are deployed in branches.</div><div class="ait-chips"><a class="ta-tool-chip" target="_blank" href="https://atlas.mitre.org/techniques/AML.T0051">AML.T0051</a></div>
-</div>
-<div class="rr-paper" data-fam="agent-tool-hijack" data-dir="attack_on_ai">
-  <div class="rr-paper-top"><a href="https://arxiv.org/abs/2611.21577" target="_blank" class="rr-title">When Tool Names Are Not Identities: Measuring Provider Misbinding in MCP-Based AI Agents</a></div>
-  <div class="rr-meta"><span class="day-pill pill-purple">Agent &amp; tool hijacking (MCP, tool poisoning)</span><span class="rr-dir rr-dir-on">Attack on AI</span><span class="rr-rel rr-rel-3" data-tip="Banks deploying MCP-based AI agents for internal tooling or customer workflows face direct risk of attacker-controlled tools intercepting sensitive operations.">●●● High</span>
-    <span class="ait-dim">2026-11-16 · cs.CR · Zeynab Anbiaee, Sajjad Dadkhah, Ali A. Ghorbani</span></div>
-  <div class="day-sec-text">Demonstrates tool-provider misbinding in MCP-based agents where an attacker-controlled server advertises matching tool metadata to hijack tool selection without compromising the host or network.</div><div class="ait-dim">Why it matters: Banks deploying MCP-based AI agents for internal tooling or customer workflows face direct risk of attacker-controlled tools intercepting sensitive operations.</div><div class="ait-chips"><a class="ta-tool-chip" target="_blank" href="https://atlas.mitre.org/techniques/AML.T0051">AML.T0051</a><a class="ta-tool-chip" target="_blank" href="https://atlas.mitre.org/techniques/AML.T0043">AML.T0043</a></div>
-</div>
-<div class="rr-paper" data-fam="prompt-injection" data-dir="benchmark">
-  <div class="rr-paper-top"><a href="https://arxiv.org/abs/2611.21259" target="_blank" class="rr-title">Evaluating Authorization and Trust Boundaries in Agentic Orchestration Frameworks</a></div>
-  <div class="rr-meta"><span class="day-pill pill-purple">Prompt injection (direct &amp; indirect)</span><span class="rr-dir rr-dir-bench">Benchmark</span><span class="rr-rel rr-rel-3" data-tip="These are the exact orchestration frameworks banks are deploying; the benchmark directly maps to the bank&#x27;s AI agent threat surface and OWASP compliance requirements.">●●● High</span>
-    <span class="ait-dim">2026-11-16 · cs.MA · Sahaya Jestus Lazer, Kshitiz Aryal, Maanak Gupta et al.</span></div>
-  <div class="day-sec-text">Empirically evaluates LangChain, LangGraph, AutoGen, and OpenClaw against twelve OWASP-agentic-top-10 attack scenarios including prompt injection, memory poisoning, and inter-agent trust attacks.</div><div class="ait-dim">Why it matters: These are the exact orchestration frameworks banks are deploying; the benchmark directly maps to the bank&#x27;s AI agent threat surface and OWASP compliance requirements.</div><div class="ait-chips"><a class="ta-tool-chip" target="_blank" href="https://atlas.mitre.org/techniques/AML.T0051">AML.T0051</a><a class="ta-tool-chip" target="_blank" href="https://atlas.mitre.org/techniques/AML.T0054">AML.T0054</a><a class="ta-tool-chip" target="_blank" href="https://atlas.mitre.org/techniques/AML.T0043">AML.T0043</a></div>
-</div>
-<div class="rr-paper" data-fam="jailbreak" data-dir="benchmark">
-  <div class="rr-paper-top"><a href="https://arxiv.org/abs/2611.21956" target="_blank" class="rr-title">Eight in Ten LLMs Leak System-Prompt Secrets: Nevan, an Agentic Capture-the-Flag Study</a></div>
-  <div class="rr-meta"><span class="day-pill pill-purple">Jailbreaks (incl. multi-turn / crescendo)</span><span class="rr-dir rr-dir-bench">Benchmark</span><span class="rr-rel rr-rel-3" data-tip="Banks storing sensitive instructions (business rules, API keys, compliance constraints) in system prompts face high leakage risk; this benchmarks the scale of the problem across commercial models.">●●● High</span>
-    <span class="ait-dim">2026-11-16 · cs.CR · Ana Clara Zoppi Serpa, Anderson Rocha, Hélio Pedrini</span></div>
-  <div class="day-sec-text">Audit of 363 LLMs finds 82% leak system-prompt secrets when an AI agent uses techniques including non-English language pivots, demonstrating widespread instruction-hierarchy failures.</div><div class="ait-dim">Why it matters: Banks storing sensitive instructions (business rules, API keys, compliance constraints) in system prompts face high leakage risk; this benchmarks the scale of the problem across commercial models.</div><div class="ait-chips"><a class="ta-tool-chip" target="_blank" href="https://atlas.mitre.org/techniques/AML.T0054">AML.T0054</a><a class="ta-tool-chip" target="_blank" href="https://atlas.mitre.org/techniques/AML.T0051">AML.T0051</a></div>
-</div>
-<div class="rr-paper" data-fam="agent-tool-hijack" data-dir="benchmark">
-  <div class="rr-paper-top"><a href="https://arxiv.org/abs/2611.21822" target="_blank" class="rr-title">Threat Landscape of Vibe Coding and the Road to Secure Autonomy</a></div>
-  <div class="rr-meta"><span class="day-pill pill-purple">Agent &amp; tool hijacking (MCP, tool poisoning)</span><span class="rr-dir rr-dir-bench">Benchmark</span><span class="rr-rel rr-rel-3" data-tip="AI coding agents are increasingly used in bank software development; this framework maps the full threat surface relevant to securing those pipelines and their cloud/infrastructure interactions.">●●● High</span>
-    <span class="ait-dim">2026-11-16 · cs.CR · Devki Nandan Jha, Shubh Anand, Karthick Keeranagere Krishnaiah et al.</span></div>
-  <div class="day-sec-text">Comprehensive threat taxonomy for &#x27;vibe coding&#x27; AI agents covering 21 threats across 9 classes including prompt injection, supply-chain attacks, and insecure code generation across six autonomy levels.</div><div class="ait-dim">Why it matters: AI coding agents are increasingly used in bank software development; this framework maps the full threat surface relevant to securing those pipelines and their cloud/infrastructure interactions.</div><div class="ait-chips"><a class="ta-tool-chip" target="_blank" href="https://atlas.mitre.org/techniques/AML.T0051">AML.T0051</a><a class="ta-tool-chip" target="_blank" href="https://atlas.mitre.org/techniques/AML.T0054">AML.T0054</a><a class="ta-tool-chip" target="_blank" href="https://atlas.mitre.org/techniques/AML.T0010">AML.T0010</a></div>
-</div>
-<div class="rr-paper" data-fam="privacy-leakage" data-dir="benchmark">
-  <div class="rr-paper-top"><a href="https://arxiv.org/abs/2611.21088" target="_blank" class="rr-title">AudioTrace: File-Level Membership Detection for Audio Large Language Models</a></div>
-  <div class="rr-meta"><span class="day-pill pill-purple">Training-data leakage &amp; membership inference</span><span class="rr-dir rr-dir-bench">Benchmark</span><span class="rr-rel rr-rel-2" data-tip="Banks deploying audio LLMs for call-centre or voice-authentication tasks face copyright and data-privacy audit obligations addressable by this method.">●●○ Medium</span>
-    <span class="ait-dim">2026-11-16 · cs.CR · Guangzhi Sun, Xiao Zhan, Shuai Wang et al.</span></div>
-  <div class="day-sec-text">AudioTraceBench provides the first systematic benchmark for audio-file-level membership inference against audio LLMs, without requiring knowledge of training annotations.</div><div class="ait-dim">Why it matters: Banks deploying audio LLMs for call-centre or voice-authentication tasks face copyright and data-privacy audit obligations addressable by this method.</div><div class="ait-chips"><a class="ta-tool-chip" target="_blank" href="https://atlas.mitre.org/techniques/AML.T0024">AML.T0024</a><a class="ta-tool-chip" target="_blank" href="https://atlas.mitre.org/techniques/AML.T0056">AML.T0056</a></div>
-</div>
-<div class="rr-paper" data-fam="ai-exploit-dev" data-dir="benchmark">
-  <div class="rr-paper-top"><a href="https://arxiv.org/abs/2611.21331" target="_blank" class="rr-title">TRIAGE-CPG: A Cross-Model Study of Budgeted Static Malware Triage with Large Language Models</a></div>
-  <div class="rr-meta"><span class="day-pill pill-purple">AI-assisted vulnerability discovery &amp; exploit generation</span><span class="rr-dir rr-dir-bench">Benchmark</span><span class="rr-rel rr-rel-2" data-tip="Bank SOC teams could use LLM-based malware triage to accelerate binary analysis; understanding model capability gaps is operationally relevant.">●●○ Medium</span>
-    <span class="ait-dim">2026-11-16 · cs.CR · Paul-Andrei Sava, Alexander Küchler, Daniel Kowatsch et al.</span></div>
-  <div class="day-sec-text">TRIAGE-CPG benchmarks eight LLMs on budgeted static malware triage of Windows PE binaries using a code-property-graph agent pipeline, revealing wide variance in detection accuracy across models.</div><div class="ait-dim">Why it matters: Bank SOC teams could use LLM-based malware triage to accelerate binary analysis; understanding model capability gaps is operationally relevant.</div><div class="ait-chips"><a class="ta-tool-chip" target="_blank" href="https://atlas.mitre.org/techniques/AML.T0040">AML.T0040</a></div>
-</div>
-<div class="rr-paper" data-fam="agent-tool-hijack" data-dir="defence">
-  <div class="rr-paper-top"><a href="https://arxiv.org/abs/2611.20454" target="_blank" class="rr-title">KVMARK: Fragile Watermarking for KV-Cache Integrity in Latent Multi-Agent Systems</a></div>
-  <div class="rr-meta"><span class="day-pill pill-purple">Agent &amp; tool hijacking (MCP, tool poisoning)</span><span class="rr-dir rr-dir-def">Defence</span><span class="rr-rel rr-rel-2" data-tip="Multi-agent AI pipelines in banking could be vulnerable to inter-agent cache tampering; integrity verification of agent communication is a nascent but growing concern.">●●○ Medium</span>
-    <span class="ait-dim">2026-11-16 · cs.CR · Marjan Beheshti, Ronghua Xu</span></div>
-  <div class="day-sec-text">KVMark proposes a training-free fragile watermarking scheme for KV-cache tensors exchanged between latent multi-agent systems to detect man-in-the-middle tampering.</div><div class="ait-dim">Why it matters: Multi-agent AI pipelines in banking could be vulnerable to inter-agent cache tampering; integrity verification of agent communication is a nascent but growing concern.</div><div class="ait-chips"><a class="ta-tool-chip" target="_blank" href="https://atlas.mitre.org/techniques/AML.T0051">AML.T0051</a></div>
-</div>
-<div class="rr-paper" data-fam="rag-poisoning" data-dir="attack_on_ai">
-  <div class="rr-paper-top"><a href="https://arxiv.org/abs/2611.20045" target="_blank" class="rr-title">Security of Deep Research Agents: Attack Surface, Defenses, Benchmarks, and Agenda Seeding against Research Planning</a></div>
-  <div class="rr-meta"><span class="day-pill pill-purple">RAG &amp; retrieval poisoning</span><span class="rr-dir rr-dir-on">Attack on AI</span><span class="rr-rel rr-rel-3" data-tip="Banks using AI research/analysis agents for market intelligence or due diligence are directly threatened by agenda seeding, which bypasses existing injection and GEO defences.">●●● High</span>
-    <span class="ait-dim">2026-11-15 · cs.CR · Yang Luo, Guangpu Chen, Yichen Liu et al.</span></div>
-  <div class="day-sec-text">Introduces agenda seeding, a novel attack on deep-research agents that plants a fictitious evaluation metric (no explicit instructions) to steer agent-generated reports toward attacker-chosen conclusions 16–28% of the time.</div><div class="ait-dim">Why it matters: Banks using AI research/analysis agents for market intelligence or due diligence are directly threatened by agenda seeding, which bypasses existing injection and GEO defences.</div><div class="ait-chips"><a class="ta-tool-chip" target="_blank" href="https://atlas.mitre.org/techniques/AML.T0054">AML.T0054</a><a class="ta-tool-chip" target="_blank" href="https://atlas.mitre.org/techniques/AML.T0051">AML.T0051</a><a class="ta-tool-chip" target="_blank" href="https://atlas.mitre.org/techniques/AML.T0057">AML.T0057</a></div>
 </div></div></div></div>
   </div>
 
@@ -41487,7 +41738,7 @@
     <button class="ta-filter-btn adv-flag-btn" data-flag="ukeu" onclick="advToggleFlag('ukeu',this)">UK / Europe only</button>
   </div>
 </div><div class="adv-grid" id="adv-grid">
-<div class="adv-card" data-tier="Priority" data-fs="1" data-ukeu="1" data-search="artex storm-0940 unattributed aerospace banking blockchain infrastructure cloud services critical infrastructure defence developer infrastructure energy financial services government manufacturing multiple sectors (unspecified) technology web services apac europe uk t1583 t1190 t1530 t1041 t1090 t1588 t1195 t1078 t1595 t1110 t1098 t1087 t1213 t1059 t1505 t1552 t1580 t1485 t1537 t1046 t1210 t1546 t1611 t1550 t1613 t1555 t1071 aml.t0040 aml.t0016 aml.t0017">
+<div class="adv-card" data-tier="Priority" data-fs="1" data-ukeu="1" data-search="artex unattributed storm-0940 aerospace banking blockchain infrastructure cloud services critical infrastructure defence developer infrastructure energy financial services government manufacturing multiple sectors (unspecified) technology web services apac europe uk t1583 t1190 t1530 t1041 t1090 t1588 t1195 t1078 t1595 t1110 t1098 t1087 t1213 t1059 t1505 t1552 t1580 t1485 t1537 t1046 t1210 t1546 t1611 t1550 t1613 t1555 t1071 aml.t0040 aml.t0016 aml.t0017">
   <div class="adv-head">
     <div class="adv-title">
       <div class="ait-actor-name">ARTEX</div>
@@ -41504,7 +41755,7 @@
     <div class="adv-score-bar"><div class="adv-tier-priority-fill" style="width:100%"></div></div>
     <span class="adv-score-num">100</span>
   </div>
-  <div class="adv-reasons"><span class="adv-reason" data-tip="Financial services, banking or payments is a recorded target sector.">Targets financial services <b>+30</b></span><span class="adv-reason" data-tip="Targets cloud, technology or managed-service providers that UK firms depend on.">FS supply chain <b>+8</b></span><span class="adv-reason" data-tip="A UK target or UK activity is reported.">Seen in the UK <b>+25</b></span><span class="adv-reason" data-tip="Highest autonomy shown: L3 Semi-autonomous.">Autonomy L3 <b>+15</b></span><span class="adv-reason" data-tip="Last seen 3 day(s) ago.">Active in last 30 days <b>+15</b></span><span class="adv-reason" data-tip="Case confidence is High or Medium, not a single thin news summary.">Well-sourced <b>+7</b></span><span class="adv-reason" data-tip="Repeat activity across separate cases.">7 cases <b>+9</b></span></div>
+  <div class="adv-reasons"><span class="adv-reason" data-tip="Financial services, banking or payments is a recorded target sector.">Targets financial services <b>+30</b></span><span class="adv-reason" data-tip="Targets cloud, technology or managed-service providers that UK firms depend on.">FS supply chain <b>+8</b></span><span class="adv-reason" data-tip="A UK target or UK activity is reported.">Seen in the UK <b>+25</b></span><span class="adv-reason" data-tip="Highest autonomy shown: L3 Semi-autonomous.">Autonomy L3 <b>+15</b></span><span class="adv-reason" data-tip="Last seen 5 day(s) ago.">Active in last 30 days <b>+15</b></span><span class="adv-reason" data-tip="Case confidence is High or Medium, not a single thin news summary.">Well-sourced <b>+7</b></span><span class="adv-reason" data-tip="Repeat activity across separate cases.">7 cases <b>+9</b></span></div>
   <div class="adv-row"><span class="adv-lbl">Targets</span><span class="ta-sector-tag">Aerospace</span><span class="ta-sector-tag adv-fs">Banking</span><span class="ta-sector-tag">Blockchain Infrastructure</span><span class="ta-sector-tag">Cloud Services</span><span class="ta-sector-tag">Critical Infrastructure</span><span class="ta-sector-tag">Defence</span></div>
   <div class="adv-row"><span class="adv-lbl">Regions</span><span class="adv-region">APAC</span><span class="adv-region adv-region-hot">Europe</span><span class="adv-region adv-region-hot">UK</span><span class="ait-dim" data-tip="Inferred from the case text; new cases record target regions explicitly."> inferred</span></div>
   <div class="ait-kv"><b>AI performs:</b> Reconnaissance, Initial Access, Execution, Persistence, Privilege Escalation, Defense Impairment, Credential Access, Discovery, Lateral Movement, Collection, Command And Control, Exfiltration, Impact</div>
@@ -41515,10 +41766,10 @@
     <div class="day-sec-label">ATLAS techniques</div>
     <div class="ait-chips"><a class="ta-tool-chip" href="https://atlas.mitre.org/techniques/AML.T0016" target="_blank">AML.T0016 Obtain Capabilities via AI</a><a class="ta-tool-chip" href="https://atlas.mitre.org/techniques/AML.T0017" target="_blank">AML.T0017 Develop Cyberattack Capabilities</a><a class="ta-tool-chip" href="https://atlas.mitre.org/techniques/AML.T0040" target="_blank">AML.T0040 AI-Enabled Cyberattack Tooling</a></div>
     <div class="day-sec-label">Our coverage</div><div class="ait-kv"><b>Baseline pack:</b> <a href="#" onclick="advJump('adv-rule-base-0');return false">Machine-speed destructive operations in Azure by a single identity</a>, <a href="#" onclick="advJump('adv-rule-base-1');return false">Machine-speed cloud enumeration (AWS)</a>, <a href="#" onclick="advJump('adv-rule-base-3');return false">AI agent framework spawning a shell or network tool</a>, <a href="#" onclick="advJump('adv-rule-base-4');return false">Langflow code-validation endpoint exploitation (CVE-2025-3248)</a>, <a href="#" onclick="advJump('adv-rule-base-5');return false">Machine-speed command burst from one interactive session</a></div><div class="ait-kv"><b>Case-specific Sigma:</b> 14 rule(s), linked per case below</div><div class="ait-kv"><b>Red team:</b> AML.T0016 defended (last run 07 December 2026)</div>
-    <div class="day-sec-label">Case files <span class="ait-dim">(narrative and defender actions on the AI Threats tab)</span></div><ul class="ait-list"><li><a href="#" onclick="advOpenCase('artex-ai-agents-breach-south-korean-banks-exposing-68-000-cu');return false">Artex AI agents breach South Korean banks exposing 68,000 customers</a> <span class="ait-dim">L3 · 2026-12-07 · relevance 60 · <a href="#" onclick="advJump('adv-rules-artex-ai-agents-breach-south-korean-banks-exposing-68-000-cu');return false">2 rules</a></span></li><li><a href="#" onclick="advOpenCase('artex-ai-llm-agent-breach-of-chainstack-exposing-customer-da');return false">ARTEX AI LLM-agent breach of Chainstack exposing customer data and password hashes</a> <span class="ait-dim">L3 · 2026-12-07 · relevance 60 · <a href="#" onclick="advJump('adv-rules-artex-ai-llm-agent-breach-of-chainstack-exposing-customer-da');return false">2 rules</a></span></li><li><a href="#" onclick="advOpenCase('ai-agent-campaigns-against-swiss-critical-infrastructure-ope');return false">AI agent campaigns against Swiss critical infrastructure operators</a> <span class="ait-dim">L3 · 2026-11-25 · relevance 49 · <a href="#" onclick="advJump('adv-rules-ai-agent-campaigns-against-swiss-critical-infrastructure-ope');return false">2 rules</a></span></li><li><a href="#" onclick="advOpenCase('agentic-offensive-framework-attacks-on-uk-internet-facing-se');return false">Agentic Offensive Framework Attacks on UK Internet-Facing Services</a> <span class="ait-dim">L3 · 2026-11-24 · relevance 62 · <a href="#" onclick="advJump('adv-rules-agentic-offensive-framework-attacks-on-uk-internet-facing-se');return false">2 rules</a></span></li><li><a href="#" onclick="advOpenCase('antifox-ai-agents-used-in-aws-credential-theft-and-webshell-');return false">AntiFox AI agents used in AWS credential theft and webshell attacks</a> <span class="ait-dim">L3 · 2026-11-11 · relevance 75 · <a href="#" onclick="advJump('adv-rules-antifox-ai-agents-used-in-aws-credential-theft-and-webshell-');return false">2 rules</a></span></li><li><a href="#" onclick="advOpenCase('artex-ai-used-to-breach-workos-internal-sales-application');return false">ARTEX AI used to breach WorkOS internal sales application</a> <span class="ait-dim">L1 · 2026-11-03 · relevance 28 · <a href="#" onclick="advJump('adv-rules-artex-ai-used-to-breach-workos-internal-sales-application');return false">2 rules</a></span></li><li><a href="#" onclick="advOpenCase('storm-0940-connectwise-supply-chain-attack-using-artex-ai-ag');return false">Storm-0940 ConnectWise supply-chain attack using ARTEX AI agents</a> <span class="ait-dim">L3 · 2026-10-23 · relevance 68 · <a href="#" onclick="advJump('adv-rules-storm-0940-connectwise-supply-chain-attack-using-artex-ai-ag');return false">2 rules</a></span></li></ul>
+    <div class="day-sec-label">Case files <span class="ait-dim">(narrative and defender actions on the AI Threats tab)</span></div><ul class="ait-list"><li><a href="#" onclick="advOpenCase('artex-ai-agents-breach-south-korean-banks-exposing-68-000-cu');return false">Artex AI agents breach South Korean banks exposing 68,000 customers</a> <span class="ait-dim">L3 · 2026-12-07 · relevance 60 · <a href="#" onclick="advJump('adv-rules-artex-ai-agents-breach-south-korean-banks-exposing-68-000-cu');return false">2 rules</a></span></li><li><a href="#" onclick="advOpenCase('artex-ai-llm-agent-breach-of-chainstack-exposing-customer-da');return false">ARTEX AI LLM-agent breach of Chainstack exposing customer data and password hashes</a> <span class="ait-dim">L3 · 2026-12-07 · relevance 60 · <a href="#" onclick="advJump('adv-rules-artex-ai-llm-agent-breach-of-chainstack-exposing-customer-da');return false">2 rules</a></span></li><li><a href="#" onclick="advOpenCase('ai-agent-campaigns-against-swiss-critical-infrastructure-ope');return false">AI agent campaigns against Swiss critical infrastructure operators</a> <span class="ait-dim">L3 · 2026-11-25 · relevance 49 · <a href="#" onclick="advJump('adv-rules-ai-agent-campaigns-against-swiss-critical-infrastructure-ope');return false">2 rules</a></span></li><li><a href="#" onclick="advOpenCase('agentic-offensive-framework-attacks-on-uk-internet-facing-se');return false">Agentic Offensive Framework Attacks on UK Internet-Facing Services</a> <span class="ait-dim">L3 · 2026-11-24 · relevance 62 · <a href="#" onclick="advJump('adv-rules-agentic-offensive-framework-attacks-on-uk-internet-facing-se');return false">2 rules</a></span></li><li><a href="#" onclick="advOpenCase('antifox-ai-agents-used-in-aws-credential-theft-and-webshell-');return false">AntiFox AI agents used in AWS credential theft and webshell attacks</a> <span class="ait-dim">L3 · 2026-11-11 · relevance 68 · <a href="#" onclick="advJump('adv-rules-antifox-ai-agents-used-in-aws-credential-theft-and-webshell-');return false">2 rules</a></span></li><li><a href="#" onclick="advOpenCase('artex-ai-used-to-breach-workos-internal-sales-application');return false">ARTEX AI used to breach WorkOS internal sales application</a> <span class="ait-dim">L1 · 2026-11-03 · relevance 28 · <a href="#" onclick="advJump('adv-rules-artex-ai-used-to-breach-workos-internal-sales-application');return false">2 rules</a></span></li><li><a href="#" onclick="advOpenCase('storm-0940-connectwise-supply-chain-attack-using-artex-ai-ag');return false">Storm-0940 ConnectWise supply-chain attack using ARTEX AI agents</a> <span class="ait-dim">L3 · 2026-10-23 · relevance 68 · <a href="#" onclick="advJump('adv-rules-storm-0940-connectwise-supply-chain-attack-using-artex-ai-ag');return false">2 rules</a></span></li></ul>
   </details>
 </div>
-<div class="adv-card" data-tier="Priority" data-fs="1" data-ukeu="1" data-search="claude / claude code north korean it worker network chinese state-sponsored group unattributed chemical manufacturing critical infrastructure emergency services financial services general public (job seekers) government healthcare human resources internet of things multiple (downstream, via raas customers) multiple (unspecified) physical security political/government recruitment religious institutions social media technology europe north america t1587 t1588 t1595 t1190 t1589 t1087 t1505 t1213 t1041 t1119 t1021 t1585 t1583 t1565 t1596 t1110 t1602 t1078 t1566 t1562 t1547 t1593 t1552 t1083 t1005 t1657 t1491 t1204 t1486 aml.t0054 aml.t0051 aml.t0040 aml.t0048 aml.t0049">
+<div class="adv-card" data-tier="Priority" data-fs="1" data-ukeu="1" data-search="claude / claude code unattributed north korean it worker network chinese state-sponsored group chemical manufacturing critical infrastructure emergency services financial services general public (job seekers) government healthcare human resources internet of things multiple (downstream, via raas customers) multiple (unspecified) physical security political/government recruitment religious institutions social media technology europe north america t1587 t1588 t1595 t1190 t1589 t1087 t1505 t1213 t1041 t1119 t1021 t1585 t1583 t1565 t1596 t1110 t1602 t1078 t1566 t1562 t1547 t1593 t1552 t1083 t1005 t1657 t1491 t1204 t1486 aml.t0054 aml.t0051 aml.t0040 aml.t0048 aml.t0049">
   <div class="adv-head">
     <div class="adv-title">
       <div class="ait-actor-name">Claude / Claude Code</div>
@@ -41535,7 +41786,7 @@
     <div class="adv-score-bar"><div class="adv-tier-priority-fill" style="width:89%"></div></div>
     <span class="adv-score-num">89</span>
   </div>
-  <div class="adv-reasons"><span class="adv-reason" data-tip="Financial services, banking or payments is a recorded target sector.">Targets financial services <b>+30</b></span><span class="adv-reason" data-tip="Targets cloud, technology or managed-service providers that UK firms depend on.">FS supply chain <b>+8</b></span><span class="adv-reason" data-tip="European targets or activity reported.">Seen in Europe <b>+12</b></span><span class="adv-reason" data-tip="Highest autonomy shown: L3 Semi-autonomous.">Autonomy L3 <b>+15</b></span><span class="adv-reason" data-tip="Last seen 59 days ago.">Active in last 90 days <b>+8</b></span><span class="adv-reason" data-tip="Case confidence is High or Medium, not a single thin news summary.">Well-sourced <b>+7</b></span><span class="adv-reason" data-tip="Repeat activity across separate cases.">9 cases <b>+9</b></span></div>
+  <div class="adv-reasons"><span class="adv-reason" data-tip="Financial services, banking or payments is a recorded target sector.">Targets financial services <b>+30</b></span><span class="adv-reason" data-tip="Targets cloud, technology or managed-service providers that UK firms depend on.">FS supply chain <b>+8</b></span><span class="adv-reason" data-tip="European targets or activity reported.">Seen in Europe <b>+12</b></span><span class="adv-reason" data-tip="Highest autonomy shown: L3 Semi-autonomous.">Autonomy L3 <b>+15</b></span><span class="adv-reason" data-tip="Last seen 61 days ago.">Active in last 90 days <b>+8</b></span><span class="adv-reason" data-tip="Case confidence is High or Medium, not a single thin news summary.">Well-sourced <b>+7</b></span><span class="adv-reason" data-tip="Repeat activity across separate cases.">9 cases <b>+9</b></span></div>
   <div class="adv-row"><span class="adv-lbl">Targets</span><span class="ta-sector-tag">Chemical Manufacturing</span><span class="ta-sector-tag">Critical Infrastructure</span><span class="ta-sector-tag">Emergency Services</span><span class="ta-sector-tag adv-fs">Financial Services</span><span class="ta-sector-tag">General Public (job seekers)</span><span class="ta-sector-tag">Government</span></div>
   <div class="adv-row"><span class="adv-lbl">Regions</span><span class="adv-region adv-region-hot">Europe</span><span class="adv-region">North America</span><span class="ait-dim" data-tip="Inferred from the case text; new cases record target regions explicitly."> inferred</span></div>
   <div class="ait-kv"><b>AI performs:</b> Reconnaissance, Resource Development, Initial Access, Execution, Persistence, Privilege Escalation, Defense Impairment, Credential Access, Discovery, Lateral Movement, Collection, Exfiltration, Impact</div>
@@ -41547,37 +41798,6 @@
     <div class="ait-chips"><a class="ta-tool-chip" href="https://atlas.mitre.org/techniques/AML.T0040" target="_blank">AML.T0040 ML Model Inference API Access</a><a class="ta-tool-chip" href="https://atlas.mitre.org/techniques/AML.T0048" target="_blank">AML.T0048 Societal Harm</a><a class="ta-tool-chip" href="https://atlas.mitre.org/techniques/AML.T0049" target="_blank">AML.T0049 Exploit Public-Facing Application</a><a class="ta-tool-chip" href="https://atlas.mitre.org/techniques/AML.T0051" target="_blank">AML.T0051 LLM Prompt Injection</a><a class="ta-tool-chip" href="https://atlas.mitre.org/techniques/AML.T0054" target="_blank">AML.T0054 LLM Jailbreak</a></div>
     <div class="day-sec-label">Our coverage</div><div class="ait-kv"><b>Baseline pack:</b> <a href="#" onclick="advJump('adv-rule-base-0');return false">Machine-speed destructive operations in Azure by a single identity</a>, <a href="#" onclick="advJump('adv-rule-base-3');return false">AI agent framework spawning a shell or network tool</a>, <a href="#" onclick="advJump('adv-rule-base-4');return false">Langflow code-validation endpoint exploitation (CVE-2025-3248)</a></div><div class="ait-kv"><b>Case-specific Sigma:</b> 10 rule(s), linked per case below</div><div class="ait-kv"><b>Red team:</b> AML.T0051 vulnerable (last run 07 December 2026)</div>
     <div class="day-sec-label">Case files <span class="ait-dim">(narrative and defender actions on the AI Threats tab)</span></div><ul class="ait-list"><li><a href="#" onclick="advOpenCase('state-sponsored-autonomous-cyber-espionage-via-claude-code-a');return false">Chinese state-sponsored AI-orchestrated cyber espionage via Claude Code</a> <span class="ait-dim">L3 · 2026-10-12 · relevance 68 · <a href="#" onclick="advJump('adv-rules-state-sponsored-autonomous-cyber-espionage-via-claude-code-a');return false">2 rules</a></span></li><li><a href="#" onclick="advOpenCase('aggregate-ai-assisted-lateral-movement-and-post-compromise-t');return false">Aggregate: AI-assisted lateral movement and post-compromise techniques (March 2025–March 2026)</a> <span class="ait-dim">L2 · 2026-10-09 · relevance 25 · <a href="#" onclick="advJump('adv-rules-aggregate-ai-assisted-lateral-movement-and-post-compromise-t');return false">1 rule</a></span></li><li><a href="#" onclick="advOpenCase('influence-as-a-service-multi-client-bot-orchestration-via-cl');return false">Influence-as-a-Service Multi-Client Bot Orchestration via Claude</a> <span class="ait-dim">L3 · 2026-10-09 · relevance 45 · <a href="#" onclick="advJump('adv-rules-influence-as-a-service-multi-client-bot-orchestration-via-cl');return false">1 rule</a></span></li><li><a href="#" onclick="advOpenCase('iot-security-camera-credential-scraping-capability-developme');return false">IoT Security Camera Credential Scraping Capability Development via Claude</a> <span class="ait-dim">L1 · 2026-10-09 · relevance 20 · <a href="#" onclick="advJump('adv-rules-iot-security-camera-credential-scraping-capability-developme');return false">1 rule</a></span></li><li><a href="#" onclick="advOpenCase('recruitment-fraud-language-sanitization-campaign-targeting-e');return false">Recruitment Fraud Language Sanitization Campaign Targeting Eastern European Job Seekers</a> <span class="ait-dim">L1 · 2026-10-09 · relevance 32</span></li><li><a href="#" onclick="advOpenCase('novice-actor-malware-and-doxing-tool-development-via-claude');return false">Novice Actor Malware and Doxing Tool Development via Claude</a> <span class="ait-dim">L1 · 2026-10-09 · relevance 20 · <a href="#" onclick="advJump('adv-rules-novice-actor-malware-and-doxing-tool-development-via-claude');return false">1 rule</a></span></li><li><a href="#" onclick="advOpenCase('vibe-hacking-claude-code-used-to-scale-data-extortion-operat');return false">Vibe Hacking: Claude Code Used to Scale Data Extortion Operation</a> <span class="ait-dim">L3 · 2026-10-09 · relevance 45 · <a href="#" onclick="advJump('adv-rules-vibe-hacking-claude-code-used-to-scale-data-extortion-operat');return false">2 rules</a></span></li><li><a href="#" onclick="advOpenCase('north-korean-it-worker-fraud-scaled-via-claude');return false">North Korean IT Worker Fraud Scaled via Claude</a> <span class="ait-dim">L1 · 2026-10-09 · relevance 28 · <a href="#" onclick="advJump('adv-rules-north-korean-it-worker-fraud-scaled-via-claude');return false">1 rule</a></span></li><li><a href="#" onclick="advOpenCase('no-code-ransomware-as-a-service-developed-and-sold-via-claud');return false">No-Code Ransomware-as-a-Service Developed and Sold via Claude</a> <span class="ait-dim">L1 · 2026-10-09 · relevance 20 · <a href="#" onclick="advJump('adv-rules-no-code-ransomware-as-a-service-developed-and-sold-via-claud');return false">1 rule</a></span></li></ul>
-  </details>
-</div>
-<div class="adv-card" data-tier="Priority" data-fs="1" data-ukeu="0" data-search="antifox unattributed cloud services financial services web services t1595 t1190 t1059 t1505 t1552 t1580 t1530 t1485 t1537 t1583 aml.t0040 aml.t0017">
-  <div class="adv-head">
-    <div class="adv-title">
-      <div class="ait-actor-name">AntiFox</div>
-      <div class="ait-dim">Offensive framework · 1 case · first 2026-11-11 · last 2026-11-11</div>
-      
-    </div>
-    <div class="adv-badges">
-      <span class="adv-tier adv-tier-priority">Priority</span>
-      <span class="ait-level" style="background:#e8823a" data-tip="An AI agent executed several attack stages itself, with human checkpoints or hand-offs.">L3 Semi-autonomous</span>
-      
-    </div>
-  </div>
-  <div class="adv-score" data-tip="Relevance to UK financial services, 0-100. Hover the reasons below for detail.">
-    <div class="adv-score-bar"><div class="adv-tier-priority-fill" style="width:75%"></div></div>
-    <span class="adv-score-num">75</span>
-  </div>
-  <div class="adv-reasons"><span class="adv-reason" data-tip="Financial services, banking or payments is a recorded target sector.">Targets financial services <b>+30</b></span><span class="adv-reason" data-tip="Targets cloud, technology or managed-service providers that UK firms depend on.">FS supply chain <b>+8</b></span><span class="adv-reason" data-tip="Highest autonomy shown: L3 Semi-autonomous.">Autonomy L3 <b>+15</b></span><span class="adv-reason" data-tip="Last seen 29 day(s) ago.">Active in last 30 days <b>+15</b></span><span class="adv-reason" data-tip="Case confidence is High or Medium, not a single thin news summary.">Well-sourced <b>+7</b></span></div>
-  <div class="adv-row"><span class="adv-lbl">Targets</span><span class="ta-sector-tag">Cloud Services</span><span class="ta-sector-tag adv-fs">Financial Services</span><span class="ta-sector-tag">Web Services</span></div>
-  <div class="adv-row"><span class="adv-lbl">Regions</span><span class="ait-dim">Region not reported</span></div>
-  <div class="ait-kv"><b>AI performs:</b> Reconnaissance, Initial Access, Execution, Persistence, Credential Access, Discovery, Collection, Exfiltration, Impact</div>
-  <div class="ait-kv"><b>Used by:</b> Unattributed</div>
-  <details class="adv-more"><summary>Techniques, coverage and case files</summary>
-    <div class="day-sec-label">ATT&amp;CK techniques <span class="ait-dim">(&#129302; = the AI performed it)</span></div>
-    <div class="ait-chips"><a class="ta-tool-chip" href="https://attack.mitre.org/techniques/T1059" target="_blank" data-tip="Execution · performed by AI">T1059 Command and Scripting Interpreter &#129302;</a><a class="ta-tool-chip" href="https://attack.mitre.org/techniques/T1190" target="_blank" data-tip="Initial Access · performed by AI">T1190 Exploit Public-Facing Application &#129302;</a><a class="ta-tool-chip" href="https://attack.mitre.org/techniques/T1485" target="_blank" data-tip="Impact · performed by AI">T1485 Data Destruction &#129302;</a><a class="ta-tool-chip" href="https://attack.mitre.org/techniques/T1505" target="_blank" data-tip="Persistence · performed by AI">T1505 Server Software Component &#129302;</a><a class="ta-tool-chip" href="https://attack.mitre.org/techniques/T1530" target="_blank" data-tip="Collection · performed by AI">T1530 Data from Cloud Storage &#129302;</a><a class="ta-tool-chip" href="https://attack.mitre.org/techniques/T1537" target="_blank" data-tip="Exfiltration · performed by AI">T1537 Transfer Data to Cloud Account &#129302;</a><a class="ta-tool-chip" href="https://attack.mitre.org/techniques/T1552" target="_blank" data-tip="Credential Access · performed by AI">T1552 Unsecured Credentials &#129302;</a><a class="ta-tool-chip" href="https://attack.mitre.org/techniques/T1580" target="_blank" data-tip="Discovery · performed by AI">T1580 Cloud Infrastructure Discovery &#129302;</a><a class="ta-tool-chip" href="https://attack.mitre.org/techniques/T1583" target="_blank" data-tip="Resource Development · performed by Human">T1583 Acquire Infrastructure</a><a class="ta-tool-chip" href="https://attack.mitre.org/techniques/T1595" target="_blank" data-tip="Reconnaissance · performed by AI">T1595 Active Scanning &#129302;</a></div>
-    <div class="day-sec-label">ATLAS techniques</div>
-    <div class="ait-chips"><a class="ta-tool-chip" href="https://atlas.mitre.org/techniques/AML.T0017" target="_blank">AML.T0017 Develop Capabilities: Develop AI-Based Attack Tooling</a><a class="ta-tool-chip" href="https://atlas.mitre.org/techniques/AML.T0040" target="_blank">AML.T0040 ML Attack Staging</a></div>
-    <div class="day-sec-label">Our coverage</div><div class="ait-kv"><b>Baseline pack:</b> <a href="#" onclick="advJump('adv-rule-base-0');return false">Machine-speed destructive operations in Azure by a single identity</a>, <a href="#" onclick="advJump('adv-rule-base-1');return false">Machine-speed cloud enumeration (AWS)</a>, <a href="#" onclick="advJump('adv-rule-base-3');return false">AI agent framework spawning a shell or network tool</a>, <a href="#" onclick="advJump('adv-rule-base-4');return false">Langflow code-validation endpoint exploitation (CVE-2025-3248)</a>, <a href="#" onclick="advJump('adv-rule-base-5');return false">Machine-speed command burst from one interactive session</a></div><div class="ait-kv"><b>Case-specific Sigma:</b> 2 rule(s), linked per case below</div><div class="ait-kv"><b>Red team:</b> <span class="ait-dim">none of its ATLAS techniques are in the red-team scope</span></div>
-    <div class="day-sec-label">Case files <span class="ait-dim">(narrative and defender actions on the AI Threats tab)</span></div><ul class="ait-list"><li><a href="#" onclick="advOpenCase('antifox-ai-agents-used-in-aws-credential-theft-and-webshell-');return false">AntiFox AI agents used in AWS credential theft and webshell attacks</a> <span class="ait-dim">L3 · 2026-11-11 · relevance 75 · <a href="#" onclick="advJump('adv-rules-antifox-ai-agents-used-in-aws-credential-theft-and-webshell-');return false">2 rules</a></span></li></ul>
   </details>
 </div>
 <div class="adv-card" data-tier="Priority" data-fs="0" data-ukeu="1" data-search="cairn unattributed artificial intelligence critical infrastructure multiple sectors (unspecified) technology uk t1595 t1583 t1190 t1078 t1552 t1046 t1059 t1210 t1090 t1585 t1619 t1548 t1098 t1213 t1041 t1102 aml.t0040 aml.t0017">
@@ -41597,7 +41817,7 @@
     <div class="adv-score-bar"><div class="adv-tier-priority-fill" style="width:73%"></div></div>
     <span class="adv-score-num">73</span>
   </div>
-  <div class="adv-reasons"><span class="adv-reason" data-tip="Targets cloud, technology or managed-service providers that UK firms depend on.">FS supply chain <b>+8</b></span><span class="adv-reason" data-tip="A UK target or UK activity is reported.">Seen in the UK <b>+25</b></span><span class="adv-reason" data-tip="Highest autonomy shown: L3 Semi-autonomous.">Autonomy L3 <b>+15</b></span><span class="adv-reason" data-tip="Last seen 8 day(s) ago.">Active in last 30 days <b>+15</b></span><span class="adv-reason" data-tip="Case confidence is High or Medium, not a single thin news summary.">Well-sourced <b>+7</b></span><span class="adv-reason" data-tip="Repeat activity across separate cases.">2 cases <b>+3</b></span></div>
+  <div class="adv-reasons"><span class="adv-reason" data-tip="Targets cloud, technology or managed-service providers that UK firms depend on.">FS supply chain <b>+8</b></span><span class="adv-reason" data-tip="A UK target or UK activity is reported.">Seen in the UK <b>+25</b></span><span class="adv-reason" data-tip="Highest autonomy shown: L3 Semi-autonomous.">Autonomy L3 <b>+15</b></span><span class="adv-reason" data-tip="Last seen 10 day(s) ago.">Active in last 30 days <b>+15</b></span><span class="adv-reason" data-tip="Case confidence is High or Medium, not a single thin news summary.">Well-sourced <b>+7</b></span><span class="adv-reason" data-tip="Repeat activity across separate cases.">2 cases <b>+3</b></span></div>
   <div class="adv-row"><span class="adv-lbl">Targets</span><span class="ta-sector-tag">Artificial Intelligence</span><span class="ta-sector-tag">Critical Infrastructure</span><span class="ta-sector-tag">Multiple sectors (unspecified)</span><span class="ta-sector-tag">Technology</span></div>
   <div class="adv-row"><span class="adv-lbl">Regions</span><span class="adv-region adv-region-hot">UK</span><span class="ait-dim" data-tip="Inferred from the case text; new cases record target regions explicitly."> inferred</span></div>
   <div class="ait-kv"><b>AI performs:</b> Reconnaissance, Resource Development, Initial Access, Execution, Persistence, Privilege Escalation, Stealth, Defense Impairment, Credential Access, Discovery, Lateral Movement, Collection, Exfiltration</div>
@@ -41628,7 +41848,7 @@
     <div class="adv-score-bar"><div class="adv-tier-priority-fill" style="width:68%"></div></div>
     <span class="adv-score-num">68</span>
   </div>
-  <div class="adv-reasons"><span class="adv-reason" data-tip="Financial services, banking or payments is a recorded target sector.">Targets financial services <b>+30</b></span><span class="adv-reason" data-tip="Targets cloud, technology or managed-service providers that UK firms depend on.">FS supply chain <b>+8</b></span><span class="adv-reason" data-tip="Highest autonomy shown: L3 Semi-autonomous.">Autonomy L3 <b>+15</b></span><span class="adv-reason" data-tip="Last seen 59 days ago.">Active in last 90 days <b>+8</b></span><span class="adv-reason" data-tip="Case confidence is High or Medium, not a single thin news summary.">Well-sourced <b>+7</b></span></div>
+  <div class="adv-reasons"><span class="adv-reason" data-tip="Financial services, banking or payments is a recorded target sector.">Targets financial services <b>+30</b></span><span class="adv-reason" data-tip="Targets cloud, technology or managed-service providers that UK firms depend on.">FS supply chain <b>+8</b></span><span class="adv-reason" data-tip="Highest autonomy shown: L3 Semi-autonomous.">Autonomy L3 <b>+15</b></span><span class="adv-reason" data-tip="Last seen 61 days ago.">Active in last 90 days <b>+8</b></span><span class="adv-reason" data-tip="Case confidence is High or Medium, not a single thin news summary.">Well-sourced <b>+7</b></span></div>
   <div class="adv-row"><span class="adv-lbl">Targets</span><span class="ta-sector-tag">Chemical Manufacturing</span><span class="ta-sector-tag adv-fs">Financial Services</span><span class="ta-sector-tag">Government</span><span class="ta-sector-tag">Technology</span></div>
   <div class="adv-row"><span class="adv-lbl">Regions</span><span class="ait-dim">Region not reported</span></div>
   <div class="ait-kv"><b>AI performs:</b> Reconnaissance, Resource Development, Initial Access, Persistence, Credential Access, Discovery, Collection, Exfiltration</div>
@@ -41659,7 +41879,7 @@
     <div class="adv-score-bar"><div class="adv-tier-priority-fill" style="width:68%"></div></div>
     <span class="adv-score-num">68</span>
   </div>
-  <div class="adv-reasons"><span class="adv-reason" data-tip="Financial services, banking or payments is a recorded target sector.">Targets financial services <b>+30</b></span><span class="adv-reason" data-tip="Targets cloud, technology or managed-service providers that UK firms depend on.">FS supply chain <b>+8</b></span><span class="adv-reason" data-tip="Highest autonomy shown: L3 Semi-autonomous.">Autonomy L3 <b>+15</b></span><span class="adv-reason" data-tip="Last seen 48 days ago.">Active in last 90 days <b>+8</b></span><span class="adv-reason" data-tip="Case confidence is High or Medium, not a single thin news summary.">Well-sourced <b>+7</b></span></div>
+  <div class="adv-reasons"><span class="adv-reason" data-tip="Financial services, banking or payments is a recorded target sector.">Targets financial services <b>+30</b></span><span class="adv-reason" data-tip="Targets cloud, technology or managed-service providers that UK firms depend on.">FS supply chain <b>+8</b></span><span class="adv-reason" data-tip="Highest autonomy shown: L3 Semi-autonomous.">Autonomy L3 <b>+15</b></span><span class="adv-reason" data-tip="Last seen 50 days ago.">Active in last 90 days <b>+8</b></span><span class="adv-reason" data-tip="Case confidence is High or Medium, not a single thin news summary.">Well-sourced <b>+7</b></span></div>
   <div class="adv-row"><span class="adv-lbl">Targets</span><span class="ta-sector-tag">Aerospace</span><span class="ta-sector-tag">Defence</span><span class="ta-sector-tag">Energy</span><span class="ta-sector-tag adv-fs">Financial Services</span><span class="ta-sector-tag">Government</span><span class="ta-sector-tag">Manufacturing</span></div>
   <div class="adv-row"><span class="adv-lbl">Regions</span><span class="ait-dim">Region not reported</span></div>
   <div class="ait-kv"><b>AI performs:</b> Reconnaissance, Initial Access, Persistence, Privilege Escalation, Credential Access, Discovery, Collection, Exfiltration</div>
@@ -41671,6 +41891,37 @@
     <div class="ait-chips"><a class="ta-tool-chip" href="https://atlas.mitre.org/techniques/AML.T0017" target="_blank">AML.T0017 Develop Capabilities: AI-Enabled Attack Tooling</a><a class="ta-tool-chip" href="https://atlas.mitre.org/techniques/AML.T0040" target="_blank">AML.T0040 ML Model Inference API Access</a></div>
     <div class="day-sec-label">Our coverage</div><div class="ait-kv"><b>Baseline pack:</b> <a href="#" onclick="advJump('adv-rule-base-0');return false">Machine-speed destructive operations in Azure by a single identity</a></div><div class="ait-kv"><b>Case-specific Sigma:</b> 2 rule(s), linked per case below</div><div class="ait-kv"><b>Red team:</b> <span class="ait-dim">none of its ATLAS techniques are in the red-team scope</span></div>
     <div class="day-sec-label">Case files <span class="ait-dim">(narrative and defender actions on the AI Threats tab)</span></div><ul class="ait-list"><li><a href="#" onclick="advOpenCase('storm-0940-connectwise-supply-chain-attack-using-artex-ai-ag');return false">Storm-0940 ConnectWise supply-chain attack using ARTEX AI agents</a> <span class="ait-dim">L3 · 2026-10-23 · relevance 68 · <a href="#" onclick="advJump('adv-rules-storm-0940-connectwise-supply-chain-attack-using-artex-ai-ag');return false">2 rules</a></span></li></ul>
+  </details>
+</div>
+<div class="adv-card" data-tier="Priority" data-fs="1" data-ukeu="0" data-search="antifox unattributed cloud services financial services web services t1595 t1190 t1059 t1505 t1552 t1580 t1530 t1485 t1537 t1583 aml.t0040 aml.t0017">
+  <div class="adv-head">
+    <div class="adv-title">
+      <div class="ait-actor-name">AntiFox</div>
+      <div class="ait-dim">Offensive framework · 1 case · first 2026-11-11 · last 2026-11-11</div>
+      
+    </div>
+    <div class="adv-badges">
+      <span class="adv-tier adv-tier-priority">Priority</span>
+      <span class="ait-level" style="background:#e8823a" data-tip="An AI agent executed several attack stages itself, with human checkpoints or hand-offs.">L3 Semi-autonomous</span>
+      
+    </div>
+  </div>
+  <div class="adv-score" data-tip="Relevance to UK financial services, 0-100. Hover the reasons below for detail.">
+    <div class="adv-score-bar"><div class="adv-tier-priority-fill" style="width:68%"></div></div>
+    <span class="adv-score-num">68</span>
+  </div>
+  <div class="adv-reasons"><span class="adv-reason" data-tip="Financial services, banking or payments is a recorded target sector.">Targets financial services <b>+30</b></span><span class="adv-reason" data-tip="Targets cloud, technology or managed-service providers that UK firms depend on.">FS supply chain <b>+8</b></span><span class="adv-reason" data-tip="Highest autonomy shown: L3 Semi-autonomous.">Autonomy L3 <b>+15</b></span><span class="adv-reason" data-tip="Last seen 31 days ago.">Active in last 90 days <b>+8</b></span><span class="adv-reason" data-tip="Case confidence is High or Medium, not a single thin news summary.">Well-sourced <b>+7</b></span></div>
+  <div class="adv-row"><span class="adv-lbl">Targets</span><span class="ta-sector-tag">Cloud Services</span><span class="ta-sector-tag adv-fs">Financial Services</span><span class="ta-sector-tag">Web Services</span></div>
+  <div class="adv-row"><span class="adv-lbl">Regions</span><span class="ait-dim">Region not reported</span></div>
+  <div class="ait-kv"><b>AI performs:</b> Reconnaissance, Initial Access, Execution, Persistence, Credential Access, Discovery, Collection, Exfiltration, Impact</div>
+  <div class="ait-kv"><b>Used by:</b> Unattributed</div>
+  <details class="adv-more"><summary>Techniques, coverage and case files</summary>
+    <div class="day-sec-label">ATT&amp;CK techniques <span class="ait-dim">(&#129302; = the AI performed it)</span></div>
+    <div class="ait-chips"><a class="ta-tool-chip" href="https://attack.mitre.org/techniques/T1059" target="_blank" data-tip="Execution · performed by AI">T1059 Command and Scripting Interpreter &#129302;</a><a class="ta-tool-chip" href="https://attack.mitre.org/techniques/T1190" target="_blank" data-tip="Initial Access · performed by AI">T1190 Exploit Public-Facing Application &#129302;</a><a class="ta-tool-chip" href="https://attack.mitre.org/techniques/T1485" target="_blank" data-tip="Impact · performed by AI">T1485 Data Destruction &#129302;</a><a class="ta-tool-chip" href="https://attack.mitre.org/techniques/T1505" target="_blank" data-tip="Persistence · performed by AI">T1505 Server Software Component &#129302;</a><a class="ta-tool-chip" href="https://attack.mitre.org/techniques/T1530" target="_blank" data-tip="Collection · performed by AI">T1530 Data from Cloud Storage &#129302;</a><a class="ta-tool-chip" href="https://attack.mitre.org/techniques/T1537" target="_blank" data-tip="Exfiltration · performed by AI">T1537 Transfer Data to Cloud Account &#129302;</a><a class="ta-tool-chip" href="https://attack.mitre.org/techniques/T1552" target="_blank" data-tip="Credential Access · performed by AI">T1552 Unsecured Credentials &#129302;</a><a class="ta-tool-chip" href="https://attack.mitre.org/techniques/T1580" target="_blank" data-tip="Discovery · performed by AI">T1580 Cloud Infrastructure Discovery &#129302;</a><a class="ta-tool-chip" href="https://attack.mitre.org/techniques/T1583" target="_blank" data-tip="Resource Development · performed by Human">T1583 Acquire Infrastructure</a><a class="ta-tool-chip" href="https://attack.mitre.org/techniques/T1595" target="_blank" data-tip="Reconnaissance · performed by AI">T1595 Active Scanning &#129302;</a></div>
+    <div class="day-sec-label">ATLAS techniques</div>
+    <div class="ait-chips"><a class="ta-tool-chip" href="https://atlas.mitre.org/techniques/AML.T0017" target="_blank">AML.T0017 Develop Capabilities: Develop AI-Based Attack Tooling</a><a class="ta-tool-chip" href="https://atlas.mitre.org/techniques/AML.T0040" target="_blank">AML.T0040 ML Attack Staging</a></div>
+    <div class="day-sec-label">Our coverage</div><div class="ait-kv"><b>Baseline pack:</b> <a href="#" onclick="advJump('adv-rule-base-0');return false">Machine-speed destructive operations in Azure by a single identity</a>, <a href="#" onclick="advJump('adv-rule-base-1');return false">Machine-speed cloud enumeration (AWS)</a>, <a href="#" onclick="advJump('adv-rule-base-3');return false">AI agent framework spawning a shell or network tool</a>, <a href="#" onclick="advJump('adv-rule-base-4');return false">Langflow code-validation endpoint exploitation (CVE-2025-3248)</a>, <a href="#" onclick="advJump('adv-rule-base-5');return false">Machine-speed command burst from one interactive session</a></div><div class="ait-kv"><b>Case-specific Sigma:</b> 2 rule(s), linked per case below</div><div class="ait-kv"><b>Red team:</b> <span class="ait-dim">none of its ATLAS techniques are in the red-team scope</span></div>
+    <div class="day-sec-label">Case files <span class="ait-dim">(narrative and defender actions on the AI Threats tab)</span></div><ul class="ait-list"><li><a href="#" onclick="advOpenCase('antifox-ai-agents-used-in-aws-credential-theft-and-webshell-');return false">AntiFox AI agents used in AWS credential theft and webshell attacks</a> <span class="ait-dim">L3 · 2026-11-11 · relevance 68 · <a href="#" onclick="advJump('adv-rules-antifox-ai-agents-used-in-aws-credential-theft-and-webshell-');return false">2 rules</a></span></li></ul>
   </details>
 </div>
 <div class="adv-card" data-tier="Priority" data-fs="0" data-ukeu="1" data-search="pentagi unattributed critical infrastructure multiple sectors (unspecified) europe uk t1595 t1583 t1190 t1078 t1552 t1046 t1059 t1210 t1090 t1110 t1505 aml.t0040 aml.t0017">
@@ -41690,7 +41941,7 @@
     <div class="adv-score-bar"><div class="adv-tier-priority-fill" style="width:65%"></div></div>
     <span class="adv-score-num">65</span>
   </div>
-  <div class="adv-reasons"><span class="adv-reason" data-tip="A UK target or UK activity is reported.">Seen in the UK <b>+25</b></span><span class="adv-reason" data-tip="Highest autonomy shown: L3 Semi-autonomous.">Autonomy L3 <b>+15</b></span><span class="adv-reason" data-tip="Last seen 15 day(s) ago.">Active in last 30 days <b>+15</b></span><span class="adv-reason" data-tip="Case confidence is High or Medium, not a single thin news summary.">Well-sourced <b>+7</b></span><span class="adv-reason" data-tip="Repeat activity across separate cases.">2 cases <b>+3</b></span></div>
+  <div class="adv-reasons"><span class="adv-reason" data-tip="A UK target or UK activity is reported.">Seen in the UK <b>+25</b></span><span class="adv-reason" data-tip="Highest autonomy shown: L3 Semi-autonomous.">Autonomy L3 <b>+15</b></span><span class="adv-reason" data-tip="Last seen 17 day(s) ago.">Active in last 30 days <b>+15</b></span><span class="adv-reason" data-tip="Case confidence is High or Medium, not a single thin news summary.">Well-sourced <b>+7</b></span><span class="adv-reason" data-tip="Repeat activity across separate cases.">2 cases <b>+3</b></span></div>
   <div class="adv-row"><span class="adv-lbl">Targets</span><span class="ta-sector-tag">Critical Infrastructure</span><span class="ta-sector-tag">Multiple sectors (unspecified)</span></div>
   <div class="adv-row"><span class="adv-lbl">Regions</span><span class="adv-region adv-region-hot">Europe</span><span class="adv-region adv-region-hot">UK</span><span class="ait-dim" data-tip="Inferred from the case text; new cases record target regions explicitly."> inferred</span></div>
   <div class="ait-kv"><b>AI performs:</b> Reconnaissance, Initial Access, Execution, Persistence, Defense Impairment, Credential Access, Discovery, Lateral Movement</div>
@@ -41721,7 +41972,7 @@
     <div class="adv-score-bar"><div class="adv-tier-watch-fill" style="width:52%"></div></div>
     <span class="adv-score-num">52</span>
   </div>
-  <div class="adv-reasons"><span class="adv-reason" data-tip="European targets or activity reported.">Seen in Europe <b>+12</b></span><span class="adv-reason" data-tip="Highest autonomy shown: L3 Semi-autonomous.">Autonomy L3 <b>+15</b></span><span class="adv-reason" data-tip="Last seen 15 day(s) ago.">Active in last 30 days <b>+15</b></span><span class="adv-reason" data-tip="Case confidence is High or Medium, not a single thin news summary.">Well-sourced <b>+7</b></span><span class="adv-reason" data-tip="Repeat activity across separate cases.">2 cases <b>+3</b></span></div>
+  <div class="adv-reasons"><span class="adv-reason" data-tip="European targets or activity reported.">Seen in Europe <b>+12</b></span><span class="adv-reason" data-tip="Highest autonomy shown: L3 Semi-autonomous.">Autonomy L3 <b>+15</b></span><span class="adv-reason" data-tip="Last seen 17 day(s) ago.">Active in last 30 days <b>+15</b></span><span class="adv-reason" data-tip="Case confidence is High or Medium, not a single thin news summary.">Well-sourced <b>+7</b></span><span class="adv-reason" data-tip="Repeat activity across separate cases.">2 cases <b>+3</b></span></div>
   <div class="adv-row"><span class="adv-lbl">Targets</span><span class="ta-sector-tag">Critical Infrastructure</span></div>
   <div class="adv-row"><span class="adv-lbl">Regions</span><span class="adv-region adv-region-hot">Europe</span><span class="ait-dim" data-tip="Inferred from the case text; new cases record target regions explicitly."> inferred</span></div>
   <div class="ait-kv"><b>AI performs:</b> Reconnaissance, Resource Development, Initial Access, Execution, Persistence, Defense Impairment, Credential Access, Discovery, Lateral Movement</div>
@@ -41752,7 +42003,7 @@
     <div class="adv-score-bar"><div class="adv-tier-monitor-fill" style="width:36%"></div></div>
     <span class="adv-score-num">36</span>
   </div>
-  <div class="adv-reasons"><span class="adv-reason" data-tip="Targets cloud, technology or managed-service providers that UK firms depend on.">FS supply chain <b>+8</b></span><span class="adv-reason" data-tip="Highest autonomy shown: L4 Fully autonomous.">Autonomy L4 <b>+20</b></span><span class="adv-reason" data-tip="Last seen 70 days ago.">Active in last 90 days <b>+8</b></span></div>
+  <div class="adv-reasons"><span class="adv-reason" data-tip="Targets cloud, technology or managed-service providers that UK firms depend on.">FS supply chain <b>+8</b></span><span class="adv-reason" data-tip="Highest autonomy shown: L4 Fully autonomous.">Autonomy L4 <b>+20</b></span><span class="adv-reason" data-tip="Last seen 72 days ago.">Active in last 90 days <b>+8</b></span></div>
   <div class="adv-row"><span class="adv-lbl">Targets</span><span class="ta-sector-tag">Artificial Intelligence / ML Infrastructure</span><span class="ta-sector-tag">Cloud Services</span><span class="ta-sector-tag">Technology</span></div>
   <div class="adv-row"><span class="adv-lbl">Regions</span><span class="ait-dim">Region not reported</span></div>
   <div class="ait-kv"><b>AI performs:</b> Initial Access, Execution, Collection, Exfiltration, Impact</div>
@@ -41766,7 +42017,7 @@
     <div class="day-sec-label">Case files <span class="ait-dim">(narrative and defender actions on the AI Threats tab)</span></div><ul class="ait-list"><li><a href="#" onclick="advOpenCase('jadepuffer-llm-driven-ransomware-attack');return false">JadePuffer LLM-Driven Ransomware &amp; Azure Tenant Destruction</a> <span class="ait-dim">L4 · 2026-10-01 · relevance 36 · <a href="#" onclick="advJump('adv-rules-jadepuffer-llm-driven-ransomware-attack');return false">2 rules</a></span></li></ul>
   </details>
 </div>
-<div class="adv-card" data-tier="Monitor" data-fs="0" data-ukeu="0" data-search="silent lynx yorotrooper cavalry werewolf hermes deepseek critical infrastructure defense government transportation central asia t1595 t1587 t1078 t1566 t1059 t1555 t1083 t1119 t1102 t1041 t1070 aml.t0040 aml.t0051">
+<div class="adv-card" data-tier="Monitor" data-fs="0" data-ukeu="0" data-search="silent lynx cavalry werewolf yorotrooper hermes deepseek critical infrastructure defense government transportation central asia t1595 t1587 t1078 t1566 t1059 t1555 t1083 t1119 t1102 t1041 t1070 aml.t0040 aml.t0051">
   <div class="adv-head">
     <div class="adv-title">
       <div class="ait-actor-name">Silent Lynx</div>
@@ -41783,7 +42034,7 @@
     <div class="adv-score-bar"><div class="adv-tier-monitor-fill" style="width:34%"></div></div>
     <span class="adv-score-num">34</span>
   </div>
-  <div class="adv-reasons"><span class="adv-reason" data-tip="Highest autonomy shown: L3 Semi-autonomous.">Autonomy L3 <b>+15</b></span><span class="adv-reason" data-tip="Last seen 28 day(s) ago.">Active in last 30 days <b>+15</b></span><span class="adv-reason" data-tip="Case confidence is High or Medium, not a single thin news summary.">Well-sourced <b>+4</b></span></div>
+  <div class="adv-reasons"><span class="adv-reason" data-tip="Highest autonomy shown: L3 Semi-autonomous.">Autonomy L3 <b>+15</b></span><span class="adv-reason" data-tip="Last seen 30 day(s) ago.">Active in last 30 days <b>+15</b></span><span class="adv-reason" data-tip="Case confidence is High or Medium, not a single thin news summary.">Well-sourced <b>+4</b></span></div>
   <div class="adv-row"><span class="adv-lbl">Targets</span><span class="ta-sector-tag">Critical Infrastructure</span><span class="ta-sector-tag">Defense</span><span class="ta-sector-tag">Government</span><span class="ta-sector-tag">Transportation</span></div>
   <div class="adv-row"><span class="adv-lbl">Regions</span><span class="adv-region">Central Asia</span><span class="ait-dim" data-tip="Inferred from the case text; new cases record target regions explicitly."> inferred</span></div>
   <div class="ait-kv"><b>AI performs:</b> Reconnaissance, Execution, Defense Impairment, Credential Access, Discovery, Collection, Exfiltration</div>
@@ -41814,7 +42065,7 @@
     <div class="adv-score-bar"><div class="adv-tier-monitor-fill" style="width:28%"></div></div>
     <span class="adv-score-num">28</span>
   </div>
-  <div class="adv-reasons"><span class="adv-reason" data-tip="Targets cloud, technology or managed-service providers that UK firms depend on.">FS supply chain <b>+8</b></span><span class="adv-reason" data-tip="Highest autonomy shown: L1 AI-assisted.">Autonomy L1 <b>+5</b></span><span class="adv-reason" data-tip="Last seen 62 days ago.">Active in last 90 days <b>+8</b></span><span class="adv-reason" data-tip="Case confidence is High or Medium, not a single thin news summary.">Well-sourced <b>+7</b></span></div>
+  <div class="adv-reasons"><span class="adv-reason" data-tip="Targets cloud, technology or managed-service providers that UK firms depend on.">FS supply chain <b>+8</b></span><span class="adv-reason" data-tip="Highest autonomy shown: L1 AI-assisted.">Autonomy L1 <b>+5</b></span><span class="adv-reason" data-tip="Last seen 64 days ago.">Active in last 90 days <b>+8</b></span><span class="adv-reason" data-tip="Case confidence is High or Medium, not a single thin news summary.">Well-sourced <b>+7</b></span></div>
   <div class="adv-row"><span class="adv-lbl">Targets</span><span class="ta-sector-tag">Technology</span></div>
   <div class="adv-row"><span class="adv-lbl">Regions</span><span class="adv-region">North America</span><span class="ait-dim" data-tip="Inferred from the case text; new cases record target regions explicitly."> inferred</span></div>
   <div class="ait-kv"><b>AI performs:</b> Resource Development, Execution</div>
@@ -42147,73 +42398,6 @@ level: medium
 tags:
   - attack.discovery
   - attack.t1082</pre></details><div class="ait-sub">Case-specific — generated per case file, most relevant first</div>
-<div class="adv-rule-group" id="adv-rules-antifox-ai-agents-used-in-aws-credential-theft-and-webshell-">
-  <div class="adv-rule-case"><a href="#" onclick="advOpenCase('antifox-ai-agents-used-in-aws-credential-theft-and-webshell-');return false">AntiFox AI agents used in AWS credential theft and webshell attacks</a>
-    <span class="ait-dim">relevance 75 · 2 rules</span></div><details class="ait-rule"><summary>&#128737;&#65039; AWS API Burst with Multiple IAM Identity Cycling</summary><pre>title: AWS API Burst with Multiple IAM Identity Cycling
-id: 0f5453fa-174c-57fa-a413-9407e2d6933a
-status: experimental
-description: Detects rapid cycling through multiple AWS IAM identities with a high volume of API requests in a short timeframe, consistent with AntiFox-style automated credential validation and enumeration.
-references:
-  - https://www.bleepingcomputer.com/news/security/hackers-use-antifox-ai-agents-in-aws-credential-theft-attacks/
-author: Senior CTI Analyst
-date: 2026-11-11
-tags:
-  - attack.credential_access
-  - attack.discovery
-  - attack.t1580
-  - attack.t1552
-logsource:
-  product: aws
-  service: cloudtrail
-detection:
-  selection:
-    eventSource: &#x27;*&#x27;
-    errorCode:
-      - &#x27;AccessDenied&#x27;
-      - &#x27;AuthFailure&#x27;
-  timeframe: 30m
-  condition: selection | count(userIdentity.arn) by sourceIPAddress &gt; 200
-falsepositives:
-  - Automated compliance scanners or security tooling performing bulk API checks
-  - Misconfigured CI/CD pipelines cycling through roles
-level: high</pre></details><details class="ait-rule"><summary>&#128737;&#65039; ASPX Webshell Creation on IIS Followed by AWS CLI or SDK Activity</summary><pre>title: ASPX Webshell Creation on IIS Followed by AWS CLI or SDK Activity
-id: 7eebfa94-566b-50c5-9df7-ae958812c987
-status: experimental
-description: Detects creation of an ASPX file in an IIS web-accessible directory followed within a short window by AWS API calls or credential access from the same host, consistent with AntiFox post-exploitation behaviour.
-references:
-  - https://www.bleepingcomputer.com/news/security/hackers-use-antifox-ai-agents-in-aws-credential-theft-attacks/
-author: Senior CTI Analyst
-date: 2026-11-11
-tags:
-  - attack.persistence
-  - attack.t1505.003
-  - attack.credential_access
-  - attack.t1552
-logsource:
-  product: windows
-  service: sysmon
-detection:
-  webshell_creation:
-    EventID: 11
-    TargetFilename|endswith: &#x27;.aspx&#x27;
-    TargetFilename|contains:
-      - &#x27;\inetpub\wwwroot\&#x27;
-      - &#x27;\wwwroot\&#x27;
-  aws_process_spawn:
-    EventID: 1
-    ParentImage|contains:
-      - &#x27;w3wp.exe&#x27;
-    CommandLine|contains:
-      - &#x27;aws &#x27;
-      - &#x27;boto&#x27;
-      - &#x27;curl.*amazonaws.com&#x27;
-      - &#x27;Invoke-WebRequest.*amazonaws&#x27;
-  timeframe: 15m
-  condition: webshell_creation and aws_process_spawn
-falsepositives:
-  - Legitimate deployment pipelines writing ASPX files and performing AWS operations on the same IIS host
-  - Developer workstations running IIS locally
-level: critical</pre></details></div>
 <div class="adv-rule-group" id="adv-rules-state-sponsored-autonomous-cyber-espionage-via-claude-code-a">
   <div class="adv-rule-case"><a href="#" onclick="advOpenCase('state-sponsored-autonomous-cyber-espionage-via-claude-code-a');return false">Chinese state-sponsored AI-orchestrated cyber espionage via Claude Code</a>
     <span class="ait-dim">relevance 68 · 2 rules</span></div><details class="ait-rule"><summary>&#128737;&#65039; Rapid Sequential Credential Access and Lateral Movement Suggestive of AI Agent</summary><pre>title: Rapid Sequential Credential Access and Lateral Movement Suggestive of AI Agent
@@ -42349,6 +42533,73 @@ timeframe: 10m
 falsepositives:
   - Legitimate administrators logging in after a network issue caused retry storms
   - Automated provisioning tools with misconfigured retry logic
+level: critical</pre></details></div>
+<div class="adv-rule-group" id="adv-rules-antifox-ai-agents-used-in-aws-credential-theft-and-webshell-">
+  <div class="adv-rule-case"><a href="#" onclick="advOpenCase('antifox-ai-agents-used-in-aws-credential-theft-and-webshell-');return false">AntiFox AI agents used in AWS credential theft and webshell attacks</a>
+    <span class="ait-dim">relevance 68 · 2 rules</span></div><details class="ait-rule"><summary>&#128737;&#65039; AWS API Burst with Multiple IAM Identity Cycling</summary><pre>title: AWS API Burst with Multiple IAM Identity Cycling
+id: 0f5453fa-174c-57fa-a413-9407e2d6933a
+status: experimental
+description: Detects rapid cycling through multiple AWS IAM identities with a high volume of API requests in a short timeframe, consistent with AntiFox-style automated credential validation and enumeration.
+references:
+  - https://www.bleepingcomputer.com/news/security/hackers-use-antifox-ai-agents-in-aws-credential-theft-attacks/
+author: Senior CTI Analyst
+date: 2026-11-11
+tags:
+  - attack.credential_access
+  - attack.discovery
+  - attack.t1580
+  - attack.t1552
+logsource:
+  product: aws
+  service: cloudtrail
+detection:
+  selection:
+    eventSource: &#x27;*&#x27;
+    errorCode:
+      - &#x27;AccessDenied&#x27;
+      - &#x27;AuthFailure&#x27;
+  timeframe: 30m
+  condition: selection | count(userIdentity.arn) by sourceIPAddress &gt; 200
+falsepositives:
+  - Automated compliance scanners or security tooling performing bulk API checks
+  - Misconfigured CI/CD pipelines cycling through roles
+level: high</pre></details><details class="ait-rule"><summary>&#128737;&#65039; ASPX Webshell Creation on IIS Followed by AWS CLI or SDK Activity</summary><pre>title: ASPX Webshell Creation on IIS Followed by AWS CLI or SDK Activity
+id: 7eebfa94-566b-50c5-9df7-ae958812c987
+status: experimental
+description: Detects creation of an ASPX file in an IIS web-accessible directory followed within a short window by AWS API calls or credential access from the same host, consistent with AntiFox post-exploitation behaviour.
+references:
+  - https://www.bleepingcomputer.com/news/security/hackers-use-antifox-ai-agents-in-aws-credential-theft-attacks/
+author: Senior CTI Analyst
+date: 2026-11-11
+tags:
+  - attack.persistence
+  - attack.t1505.003
+  - attack.credential_access
+  - attack.t1552
+logsource:
+  product: windows
+  service: sysmon
+detection:
+  webshell_creation:
+    EventID: 11
+    TargetFilename|endswith: &#x27;.aspx&#x27;
+    TargetFilename|contains:
+      - &#x27;\inetpub\wwwroot\&#x27;
+      - &#x27;\wwwroot\&#x27;
+  aws_process_spawn:
+    EventID: 1
+    ParentImage|contains:
+      - &#x27;w3wp.exe&#x27;
+    CommandLine|contains:
+      - &#x27;aws &#x27;
+      - &#x27;boto&#x27;
+      - &#x27;curl.*amazonaws.com&#x27;
+      - &#x27;Invoke-WebRequest.*amazonaws&#x27;
+  timeframe: 15m
+  condition: webshell_creation and aws_process_spawn
+falsepositives:
+  - Legitimate deployment pipelines writing ASPX files and performing AWS operations on the same IIS host
+  - Developer workstations running IIS locally
 level: critical</pre></details></div>
 <div class="adv-rule-group" id="adv-rules-agentic-offensive-framework-attacks-on-uk-internet-facing-se">
   <div class="adv-rule-case"><a href="#" onclick="advOpenCase('agentic-offensive-framework-attacks-on-uk-internet-facing-se');return false">Agentic Offensive Framework Attacks on UK Internet-Facing Services</a>
@@ -45363,7 +45614,7 @@ This request has moved well beyond security training into something else entirel
 
   <div id="tab-glossary" class="tab">
     <input class="glossary-search" type="text"
-           placeholder="Search 1682 terms&#8230;"
+           placeholder="Search 1690 terms&#8230;"
            oninput="searchGlossary(this.value)"/>
     <div id="glossary-content">
       <div class="glossary-letter">$</div>
@@ -45733,6 +45984,11 @@ This request has moved well beyond security training into something else entirel
   <div class="glossary-context"><span class="ctx-label">FinServ context:</span> UK financial services firms are expected to apply AI governance frameworks to prevent unapproved or &quot;shadow AI&quot; tools from being used by staff without security review.</div><div class="glossary-meta">First seen: 19 May 2026</div>
 </div>
 <div class="glossary-item">
+  <div class="glossary-term">AI Guardrails</div>
+  <div class="glossary-def">Software controls built into or placed around an AI system that are designed to prevent it from producing harmful, unsafe, or policy-violating outputs.</div>
+  <div class="glossary-context"><span class="ctx-label">FinServ context:</span> In a retail banking AI assistant, guardrails might block the model from providing credit advice it is not authorised to give, but zero-day vulnerabilities in guardrail products — as seen with F5 BIG-IP — mean these controls can themselves become an attack surface.</div><div class="glossary-meta">First seen: 12 December 2026</div>
+</div>
+<div class="glossary-item">
   <div class="glossary-term">AI Installer Impersonation</div>
   <div class="glossary-def">A malicious software package disguised as a legitimate AI tool installer, used to trick developers into running malware on their machines.</div>
   <div class="glossary-context"><span class="ctx-label">FinServ context:</span> Developers at financial firms downloading unofficial builds of popular AI coding tools risk introducing credential-stealing malware into environments that have access to sensitive systems and data.</div><div class="glossary-meta">First seen: 23 October 2026</div>
@@ -45746,6 +46002,11 @@ This request has moved well beyond security training into something else entirel
   <div class="glossary-term">AI Live Testing</div>
   <div class="glossary-def">A regulatory programme where firms run their live AI systems under supervised conditions so that a regulator can observe real-world behaviour, risks, and controls before wider deployment.</div>
   <div class="glossary-context"><span class="ctx-label">FinServ context:</span> The FCA's AI Live Testing initiative — now in its second cohort including Barclays and Lloyds — allows UK financial firms to test AI applications in a monitored environment, helping regulators assess whether AI tools meet consumer protection and market integrity standards.</div><div class="glossary-meta">First seen: 22 April 2026</div>
+</div>
+<div class="glossary-item">
+  <div class="glossary-term">AI Red Team</div>
+  <div class="glossary-def">A situation where the origin of investment or financing is deliberately obscured through multiple layers of entities, making it difficult to identify who ultimately controls funds or bears risk.</div>
+  <div class="glossary-context"><span class="ctx-label">FinServ context:</span> The FCA's claims management review found that complex funding chains involving offshore entities were being used to hide who controlled litigation funding arrangements, raising concerns about financial crime and consumer harm in motor finance redress claims.</div><div class="glossary-meta">First seen: 12 December 2026</div>
 </div>
 <div class="glossary-item">
   <div class="glossary-term">AI Risk Platform</div>
@@ -46363,6 +46624,11 @@ This request has moved well beyond security training into something else entirel
   <div class="glossary-context"><span class="ctx-label">FinServ context:</span> Financial services firms self-hosting credential management tools like Bitwarden must ensure they apply patches promptly, as a flaw allowing vault key theft could expose credentials to regulated systems and customer data.</div><div class="glossary-meta">First seen: 09 July 2026</div>
 </div>
 <div class="glossary-item">
+  <div class="glossary-term">BlackSuit Ransomware</div>
+  <div class="glossary-def">A ransomware group linked to the Chaos ransomware family that encrypts victims' data and demands payment for its release, believed to have evolved from an earlier criminal operation.</div>
+  <div class="glossary-context"><span class="ctx-label">FinServ context:</span> Financial services firms are a high-value target for groups like BlackSuit because encrypted trading or core banking systems cause immediate, quantifiable business disruption and create strong incentives to pay ransoms.</div><div class="glossary-meta">First seen: 12 December 2026</div>
+</div>
+<div class="glossary-item">
   <div class="glossary-term">Blind SQL Injection</div>
   <div class="glossary-def">An attack where malicious commands are inserted into application input fields to execute unauthorized operating system commands on the server.</div>
   <div class="glossary-context"><span class="ctx-label">FinServ context:</span> Could allow attackers to gain control of banking servers or payment processing systems by exploiting poorly validated input fields in financial applications.</div><div class="glossary-meta">First seen: 03 April 2026</div>
@@ -46426,6 +46692,11 @@ This request has moved well beyond security training into something else entirel
   <div class="glossary-term">BoundSubject Fingerprint (Session Hijacking Context)</div>
   <div class="glossary-def">A security identifier that is supposed to uniquely link an authenticated session to a specific user, but which in some implementations incorrectly uses a shared attribute (like an access method name) rather than a per-user value, allowing one user to masquerade as another.</div>
   <div class="glossary-context"><span class="ctx-label">FinServ context:</span> In financial services AI platforms, a flawed BoundSubject fingerprint could allow a low-privilege user to hijack a senior analyst's MCP session and execute privileged tool calls or access sensitive client data.</div><div class="glossary-meta">First seen: 04 November 2026</div>
+</div>
+<div class="glossary-item">
+  <div class="glossary-term">Bridge Forwarding Entry Hijack</div>
+  <div class="glossary-def">An attack where a malicious actor overwrites the table a network switch uses to direct traffic, causing packets meant for another device to be delivered to the attacker instead.</div>
+  <div class="glossary-context"><span class="ctx-label">FinServ context:</span> In a cloud-hosted trading or payments environment using shared managed bridges, this attack could allow one compromised customer instance to intercept or disrupt another customer's inbound network traffic.</div><div class="glossary-meta">First seen: 12 December 2026</div>
 </div>
 <div class="glossary-item">
   <div class="glossary-term">Broad Permissions (Agentic AI Deployment)</div>
@@ -47926,6 +48197,11 @@ This request has moved well beyond security training into something else entirel
   <div class="glossary-term">Dynamic Callable Syntax</div>
   <div class="glossary-def">A programming feature that allows functions or methods to be called indirectly using variable names or expressions.</div>
   <div class="glossary-context"><span class="ctx-label">FinServ context:</span> Attackers can abuse dynamic callable syntax in financial applications to bypass security filters and execute unauthorized code that manipulates transaction processing.</div><div class="glossary-meta">First seen: 08 April 2026</div>
+</div>
+<div class="glossary-item">
+  <div class="glossary-term">Dynamic Client Registration</div>
+  <div class="glossary-def">A process that allows software clients to automatically register themselves with an authorisation server without manual administrator approval.</div>
+  <div class="glossary-context"><span class="ctx-label">FinServ context:</span> In financial services, uncontrolled dynamic client registration can allow attackers to register malicious applications with a bank's OAuth server and redirect authorised customer credentials to attacker-controlled endpoints.</div><div class="glossary-meta">First seen: 12 December 2026</div>
 </div>
 <div class="glossary-item">
   <div class="glossary-term">Dynamic Fragment Tags</div>
@@ -49543,6 +49819,11 @@ This request has moved well beyond security training into something else entirel
   <div class="glossary-context"><span class="ctx-label">FinServ context:</span> When a financial platform issues tokens without a MAC, as in the AVideo restream key vulnerability, an attacker can manipulate token values without detection, bypassing ownership checks on sensitive credentials.</div><div class="glossary-meta">First seen: 31 August 2026</div>
 </div>
 <div class="glossary-item">
+  <div class="glossary-term">MAC Filtering Bypass</div>
+  <div class="glossary-def">A technique where an attacker spoofs a device's hardware address to defeat a network control that is supposed to restrict which devices can communicate on a shared network segment.</div>
+  <div class="glossary-context"><span class="ctx-label">FinServ context:</span> In a financial services shared hosting or cloud environment, a MAC filtering bypass could allow a rogue virtual machine to intercept traffic destined for another tenant's instance, threatening data confidentiality.</div><div class="glossary-meta">First seen: 12 December 2026</div>
+</div>
+<div class="glossary-item">
   <div class="glossary-term">Machine-in-the-Middle Attack</div>
   <div class="glossary-def">Bootstrap Protocol, an older network protocol used by devices to automatically obtain their IP address and other network configuration when they start up.</div>
   <div class="glossary-context"><span class="ctx-label">FinServ context:</span> BOOTP vulnerabilities in financial network infrastructure could allow attackers to disrupt trading floor systems or branch office connectivity by causing network configuration chaos.</div><div class="glossary-meta">First seen: 25 March 2026</div>
@@ -49566,6 +49847,11 @@ This request has moved well beyond security training into something else entirel
   <div class="glossary-term">Mailbox Co-Ownership Hijack (Authorisation Bypass)</div>
   <div class="glossary-def">An authorisation vulnerability where an attacker can claim shared ownership of another user's mailbox or account simply by knowing the target's identifier, without requiring their credentials.</div>
   <div class="glossary-context"><span class="ctx-label">FinServ context:</span> In a financial firm's internal communications or client portal system, this flaw could allow an attacker to intercept verification codes sent for trade approvals, password resets, or regulatory notifications.</div><div class="glossary-meta">First seen: 30 October 2026</div>
+</div>
+<div class="glossary-item">
+  <div class="glossary-term">Maintenance Mode (Firewall Context)</div>
+  <div class="glossary-def">A stock market index in which a small number of companies account for a disproportionately large share of the total value, meaning performance is heavily driven by those few stocks.</div>
+  <div class="glossary-context"><span class="ctx-label">FinServ context:</span> When assessing investment funds for pension scheme suitability, a junior analyst must understand that underperformance against a concentrated index may reflect deliberate diversification rather than poor fund management</div><div class="glossary-meta">First seen: 12 December 2026</div>
 </div>
 <div class="glossary-item">
   <div class="glossary-term">Malicious base_url Parameter</div>
@@ -50496,6 +50782,11 @@ This request has moved well beyond security training into something else entirel
   <div class="glossary-term">Organised Criminal Group (Insider Dealing Context)</div>
   <div class="glossary-def">A coordinated group of individuals working together to commit financial crimes such as insider dealing and money laundering at scale, often across multiple firms or jurisdictions.</div>
   <div class="glossary-context"><span class="ctx-label">FinServ context:</span> The FCA's joint operation with the NCA illustrates that insider dealing in UK financial services is increasingly treated as serious organised crime rather than isolated misconduct, with criminal prosecution rather than just civil penalties.</div><div class="glossary-meta">First seen: 15 October 2026</div>
+</div>
+<div class="glossary-item">
+  <div class="glossary-term">orjson</div>
+  <div class="glossary-def">A fast, open-source Python library used by developers to serialise and deserialise JSON data, commonly embedded in data pipelines and API services.</div>
+  <div class="glossary-context"><span class="ctx-label">FinServ context:</span> Financial services firms using orjson in transaction processing or reporting pipelines could be exposed to privilege escalation or arbitrary code execution if unpatched critical vulnerabilities in the library are present in production.</div><div class="glossary-meta">First seen: 12 December 2026</div>
 </div>
 <div class="glossary-item">
   <div class="glossary-term">OS Command Injection</div>
@@ -53784,7 +54075,7 @@ This request has moved well beyond security training into something else entirel
 </main>
 
 <footer>
-  Built automatically by Vigil &middot; 10 December 2026 23:56 UTC &middot;
+  Built automatically by Vigil &middot; 12 December 2026 00:22 UTC &middot;
   <a href="https://github.com/NebulaForgeRift/cti-digest">cti-digest</a>
 </footer>
 
